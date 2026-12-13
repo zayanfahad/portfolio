@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Frame House — Video Editing & Motion Design</title>
-  <meta name="description" content="Retention-focused YouTube editing, SaaS product explainers, and custom After Effects motion graphics by Zayan Fahad. 48-hour turnaround.">
+  <meta name="description" content="High-retention video editing, SaaS product explainers, and custom After Effects motion design by Zayan Fahad. 48-hour turnaround.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A0A0A'/%3E%3Cpath d='M16 20 L32 9 L48 20 L48 27 L32 16 L16 27 Z' fill='%23FFFFFF'/%3E%3Cpath d='M16 32 L24 26.5 L24 54 L16 54 Z M40 26.5 L48 32 L48 54 L40 54 Z' fill='%23FFFFFF'/%3E%3Crect x='23' y='37' width='18' height='7' fill='%23FFFFFF'/%3E%3Cpath d='M44 8 H56 V20 H52 V12 H44 Z' fill='%23DF4722'/%3E%3C/svg%3E">
 
   <script src="https://cdn.tailwindcss.com"></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <script>
@@ -20,7 +20,6 @@
         extend: {
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            serif: ['"Instrument Serif"', 'serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
           },
           colors: {
@@ -96,22 +95,22 @@
     </div>
   </header>
 
-  <!-- COMPACT INTRO + IMMEDIATE WORK GRID -->
+  <!-- MAIN CONTENT -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-20">
 
-    <!-- Compact Top Pitch -->
+    <!-- Clean Professional Headline -->
     <div class="max-w-3xl pb-10">
       <p class="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-muted mb-3 flex items-center gap-2">
         <span class="w-1.5 h-1.5 rounded-full bg-vermilion inline-block"></span>
         <span>PREMIERE PRO & AFTER EFFECTS • 48-HOUR TURNAROUND</span>
       </p>
 
-      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-ink leading-[1.08]">
-        Retention editing & custom <span class="font-serif italic font-normal">motion graphics</span> for YouTube & SaaS.
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.08]">
+        High-retention video editing & <span class="text-vermilion">motion design.</span>
       </h1>
 
       <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed max-w-2xl">
-        Direct 1-on-1 post-production by Zayan Fahad. Available for SaaS launch explainers, long-form YouTube cuts, paid test edits, and agency overflow.
+        YouTube long-form, SaaS product explainers, and short-form cuts — edited directly by Zayan Fahad. Available for single paid test edits, ongoing retainers, and agency overflow.
       </p>
     </div>
 
@@ -123,22 +122,203 @@
 
       <div class="flex flex-wrap items-center gap-1.5">
         <button type="button" onclick="filterPortfolio('all')" data-filter="all" class="filter-tab px-3.5 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors">
-          All (<span id="count-all">8</span>)
+          All (8)
         </button>
         <button type="button" onclick="filterPortfolio('saas-motion')" data-filter="saas-motion" class="filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">
-          SaaS & Motion (<span id="count-saas-motion">2</span>)
+          SaaS & Motion (2)
         </button>
         <button type="button" onclick="filterPortfolio('talking-head')" data-filter="talking-head" class="filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">
-          YouTube Long-Form (<span id="count-talking-head">4</span>)
+          YouTube Long-Form (4)
         </button>
         <button type="button" onclick="filterPortfolio('short-form')" data-filter="short-form" class="filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">
-          Short-Form (<span id="count-short-form">2</span>)
+          Short-Form (2)
         </button>
       </div>
     </div>
 
-    <!-- 3-Column Portfolio Grid -->
-    <div id="portfolioGrid" class="pt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    <!-- 3-Column Portfolio Grid (100% Static HTML — Always Visible) -->
+    <div id="portfolioGrid" class="pt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 01: ChipaEditor SaaS -->
+      <article data-category="saas-motion" onclick="openVideoPlayer('1254951314', 'ChipaEditor — SaaS Product Launch & UI Explainer', 'SaaS Motion • 16:9', '16:9')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">ChipaEditor</span>
+          <img data-vimeo-thumb="1254951314" src="https://vumbnail.com/1254951314.jpg" alt="ChipaEditor — SaaS Product Launch & UI Explainer" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">01</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">SaaS Motion • 16:9</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">ChipaEditor — SaaS Product Launch & UI Explainer</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">Custom 3D feature cards, live trading dashboard UI animation, crisp easing, and launch CTA.</p>
+        </div>
+      </article>
+
+      <!-- 02: $0 to $13.7M Motion Talking Head -->
+      <article data-category="talking-head" onclick="openVideoPlayer('1254950326', 'From $0 to $13.7M — Talking-Head Motion Edit', 'YouTube Motion • 16:9', '16:9')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">YouTube Motion</span>
+          <img data-vimeo-thumb="1254950326" src="https://vumbnail.com/1254950326.jpg" alt="From $0 to $13.7M — Talking-Head Motion Edit" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">02</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">YouTube Motion • 16:9</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">From $0 to $13.7M — Talking-Head Motion Edit</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">3D chess & timeline visuals, animated clock callouts, and high-retention founder pacing.</p>
+        </div>
+      </article>
+
+      <!-- 03: 3 Billion Searches -->
+      <article data-category="talking-head" onclick="openVideoPlayer('1254950864', '3 Billion Searches — High-Retention YouTube Intro', 'Long-Form • 16:9', '16:9')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">Long-Form</span>
+          <img data-vimeo-thumb="1254950864" src="https://vumbnail.com/1254950864.jpg" alt="3 Billion Searches — High-Retention YouTube Intro" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">03</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">Long-Form • 16:9</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">3 Billion Searches — High-Retention YouTube Intro</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">Tightened 30-second hook with custom search bar animation, 3D platform visuals, and SFX.</p>
+        </div>
+      </article>
+
+      <!-- 04: Why Quitting TV Rewires Focus -->
+      <article data-category="talking-head" onclick="openVideoPlayer('1254953379', 'Why Quitting TV Rewires Focus — Documentary Cut', 'Long-Form • 16:9', '16:9')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">Documentary Cut</span>
+          <img data-vimeo-thumb="1254953379" src="https://vumbnail.com/1254953379.jpg" alt="Why Quitting TV Rewires Focus — Documentary Cut" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">04</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">Long-Form • 16:9</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">Why Quitting TV Rewires Focus — Documentary Cut</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">Stylized 3D visual metaphors, invisible J-cuts, custom icon animations, and balanced vocal mix.</p>
+        </div>
+      </article>
+
+      <!-- 05: Tony Robbins Money Lessons -->
+      <article data-category="talking-head" onclick="openVideoPlayer('1254953664', 'Tony Robbins Money Lessons — Story-Driven Intro', 'Long-Form • 16:9', '16:9')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">Long-Form</span>
+          <img data-vimeo-thumb="1254953664" src="https://vumbnail.com/1254953664.jpg" alt="Tony Robbins Money Lessons — Story-Driven Intro" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">05</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">Long-Form • 16:9</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">Tony Robbins Money Lessons — Story-Driven Intro</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">Editorial typography, atmospheric B-roll cutaways, and cinematic pacing built to hook viewers.</p>
+        </div>
+      </article>
+
+      <!-- 06: $70B Revenue Uplift Short (9:16) -->
+      <article data-category="short-form" onclick="openVideoPlayer('1254949654', '$70B Revenue Uplift — Kinetic Motion Short', 'Short-Form • 9:16', '9:16')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">Short-Form 9:16</span>
+          <img data-vimeo-thumb="1254949654" src="https://vumbnail.com/1254949654.jpg" alt="" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none">
+          <div class="relative z-10 w-full h-full flex items-center justify-center py-2">
+            <img data-vimeo-thumb="1254949654" src="https://vumbnail.com/1254949654.jpg" alt="$70B Revenue Uplift — Kinetic Motion Short" onerror="this.style.opacity='0'" class="h-full aspect-[9/16] object-cover rounded-[4px] border border-white/15 group-hover:scale-[1.03] transition-transform duration-500">
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">06</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">Short-Form • 9:16</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">$70B Revenue Uplift — Kinetic Motion Short</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">3-second visual hook, custom After Effects data cards, contextual overlays, and synced captions.</p>
+        </div>
+      </article>
+
+      <!-- 07: 9x9 Mandala Method -->
+      <article data-category="saas-motion" onclick="openVideoPlayer('1254940564', 'The 9×9 Mandala Method — Educational Breakdown', 'Educational • 16:9', '16:9')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">Educational</span>
+          <img data-vimeo-thumb="1254940564" src="https://vumbnail.com/1254940564.jpg" alt="The 9×9 Mandala Method — Educational Breakdown" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">07</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">Educational • 16:9</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">The 9×9 Mandala Method — Educational Breakdown</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">Animated goal roadmap intro paired with whiteboard callouts, guided zooms, and chapter rhythm.</p>
+        </div>
+      </article>
+
+      <!-- 08: Fast-Cut Lifestyle & Culinary Montage -->
+      <article data-category="short-form" onclick="openVideoPlayer('1254951894', 'Fast-Cut Lifestyle & Culinary Montage', 'Fast-Cut • 16:9', '16:9')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col">
+        <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden flex items-center justify-center">
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-white/30 select-none">Fast-Cut</span>
+          <img data-vimeo-thumb="1254951894" src="https://vumbnail.com/1254951894.jpg" alt="Fast-Cut Lifestyle & Culinary Montage" onerror="this.style.opacity='0'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <div class="absolute top-3 left-3 z-20">
+            <span class="px-2 py-1 rounded-[4px] bg-black/70 text-white/90 font-mono text-[10px] font-semibold">08</span>
+          </div>
+          <div class="absolute bottom-3 right-3 z-20">
+            <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
+              <i class="fa-solid fa-play text-[9px]"></i><span>Play</span>
+            </span>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col">
+          <div class="font-mono text-[11px] text-muted mb-1.5">Fast-Cut • 16:9</div>
+          <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">Fast-Cut Lifestyle & Culinary Montage</h3>
+          <p class="mt-2 text-xs text-muted leading-relaxed">Beat-synced match cuts, kinetic pacing, and crisp transitions across a 15-second sequence.</p>
+        </div>
+      </article>
+
+    </div>
 
     <!-- Direct Contact Strip -->
     <section id="contact" class="mt-16 p-7 sm:p-10 rounded-[10px] bg-surface border border-hairline flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -201,263 +381,118 @@
         </div>
       </div>
 
-      <div id="modalPlayerMount" class="w-full aspect-video max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden"></div>
+      <div id="modalPlayerMount" class="w-full aspect-video max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden">
+        <iframe id="vimeoFrame" src="about:blank" class="w-full h-full border-0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" allowfullscreen></iframe>
+      </div>
     </div>
   </div>
 
   <!-- TOAST -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 items-center gap-2 px-4 py-2.5 rounded-[6px] bg-ink text-white text-xs font-medium border border-white/10 hidden">
     <span class="w-1.5 h-1.5 rounded-full bg-vermilion"></span>
-    <span id="toastText">Copied email</span>
+    <span id="toastText">Copied framehouse24@gmail.com</span>
   </div>
 
-  <!-- STANDARD SCRIPT (WORKS ON BOTH LOCAL file:/// AND GITHUB PAGES) -->
+  <!-- MINIMAL VANILLA SCRIPT (ZERO HTML STRINGS, ZERO MODULES) -->
   <script>
-    const FALLBACK_VIDEO_THUMB = "data:image/svg+xml;utf8," + encodeURIComponent(
-      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
-        <rect width="1280" height="720" fill="#0B0F1A"/>
-        <rect x="48" y="48" width="1184" height="624" fill="none" stroke="#1F2937" stroke-width="2"/>
-        <text x="640" y="370" text-anchor="middle" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="6">FRAME HOUSE</text>
-      </svg>`
-    );
-
-    const VIDEOS = [
-      {
-        id: "fh-1",
-        vimeoId: "1254951314",
-        title: "ChipaEditor — SaaS Product Launch & UI Explainer",
-        category: "saas-motion",
-        tag: "SaaS Motion • 16:9",
-        aspect: "16:9",
-        note: "Custom 3D feature cards, live trading dashboard UI animation, crisp easing, and launch CTA."
-      },
-      {
-        id: "fh-2",
-        vimeoId: "1254950326",
-        title: "From $0 to $13.7M — Talking-Head Motion Edit",
-        category: "talking-head",
-        tag: "YouTube Motion • 16:9",
-        aspect: "16:9",
-        note: "3D chess & timeline visuals, animated clock callouts, and high-retention founder pacing."
-      },
-      {
-        id: "fh-3",
-        vimeoId: "1254950864",
-        title: "3 Billion Searches — High-Retention YouTube Intro",
-        category: "talking-head",
-        tag: "Long-Form • 16:9",
-        aspect: "16:9",
-        note: "Tightened 30-second hook with custom search bar animation, 3D platform visuals, and SFX."
-      },
-      {
-        id: "fh-4",
-        vimeoId: "1254953379",
-        title: "Why Quitting TV Rewires Focus — Documentary Cut",
-        category: "talking-head",
-        tag: "Long-Form • 16:9",
-        aspect: "16:9",
-        note: "Stylized 3D visual metaphors, invisible J-cuts, custom icon animations, and balanced vocal mix."
-      },
-      {
-        id: "fh-5",
-        vimeoId: "1254953664",
-        title: "Tony Robbins Money Lessons — Story-Driven Intro",
-        category: "talking-head",
-        tag: "Long-Form • 16:9",
-        aspect: "16:9",
-        note: "Editorial typography, atmospheric B-roll cutaways, and cinematic pacing built to hook viewers."
-      },
-      {
-        id: "fh-6",
-        vimeoId: "1254949654",
-        title: "$70B Revenue Uplift — Kinetic Motion Short",
-        category: "short-form",
-        tag: "Short-Form • 9:16",
-        aspect: "9:16",
-        note: "3-second visual hook, custom After Effects data cards, contextual overlays, and synced captions."
-      },
-      {
-        id: "fh-7",
-        vimeoId: "1254940564",
-        title: "The 9×9 Mandala Method — Educational Breakdown",
-        category: "saas-motion",
-        tag: "Educational • 16:9",
-        aspect: "16:9",
-        note: "Animated goal roadmap intro paired with whiteboard callouts, guided zooms, and chapter rhythm."
-      },
-      {
-        id: "fh-8",
-        vimeoId: "1254951894",
-        title: "Fast-Cut Lifestyle & Culinary Montage",
-        category: "short-form",
-        tag: "Fast-Cut • 16:9",
-        aspect: "16:9",
-        note: "Beat-synced match cuts, kinetic pacing, and crisp transitions across a 15-second sequence."
-      }
-    ];
-
-    let activeFilter = "all";
-    const thumbCache = {};
-
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """)
-        .replace(/'/g, "'");
-    }
-
-    function buildCardHTML(item, rankNum) {
-      const thumb = thumbCache[item.vimeoId] || `https://vumbnail.com/${item.vimeoId}.jpg`;
-      const isVertical = item.aspect === "9:16";
-      const rankBadge = String(rankNum).padStart(2, "0");
-
-      return `
-        <article onclick="openVideoPlayer('${item.id}')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col justify-between">
-          <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden">
-            ${isVertical ? `
-              <img data-vimeo-thumb="${item.vimeoId}" src="${thumb}" alt="" onerror="this.onerror=null; this.src=FALLBACK_VIDEO_THUMB;" class="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none" />
-              <div class="relative z-10 w-full h-full flex items-center justify-center py-2">
-                <img data-vimeo-thumb="${item.vimeoId}" src="${thumb}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src=FALLBACK_VIDEO_THUMB;" class="h-full aspect-[9/16] object-cover rounded-[4px] border border-white/15 group-hover:scale-[1.03] transition-transform duration-500" />
-              </div>
-            ` : `
-              <img data-vimeo-thumb="${item.vimeoId}" src="${thumb}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src=FALLBACK_VIDEO_THUMB;" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
-            `}
-
-            <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
-
-            <div class="absolute top-3 left-3 z-20">
-              <span class="px-2 py-1 rounded-[4px] bg-black/70 backdrop-blur-sm text-white/90 font-mono text-[10px] font-semibold">
-                ${rankBadge}
-              </span>
-            </div>
-
-            <div class="absolute bottom-3 right-3 z-20">
-              <span class="px-3 py-1.5 rounded-[5px] bg-vermilion group-hover:bg-vermilionDark text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors shadow-sm">
-                <i class="fa-solid fa-play text-[9px]"></i>
-                <span>Play</span>
-              </span>
-            </div>
-          </div>
-
-          <div class="p-5 flex-1 flex flex-col">
-            <div class="font-mono text-[11px] text-muted mb-1.5">${escapeHtml(item.tag)}</div>
-            <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">
-              ${escapeHtml(item.title)}
-            </h3>
-            <p class="mt-2 text-xs text-muted leading-relaxed">
-              ${escapeHtml(item.note)}
-            </p>
-          </div>
-        </article>
-      `;
-    }
-
-    function renderPortfolio() {
-      const items = activeFilter === "all"
-        ? VIDEOS
-        : VIDEOS.filter((v) => v.category === activeFilter);
-
-      document.getElementById("portfolioGrid").innerHTML = items
-        .map((item, idx) => buildCardHTML(item, idx + 1))
-        .join("");
-    }
-
     function filterPortfolio(cat) {
-      activeFilter = cat;
-      document.querySelectorAll(".filter-tab").forEach((btn) => {
-        btn.className = btn.getAttribute("data-filter") === cat
-          ? "filter-tab px-3.5 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors"
-          : "filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors";
-      });
-      renderPortfolio();
-    }
-
-    function openVideoPlayer(id) {
-      const item = VIDEOS.find((v) => v.id === id);
-      if (!item) return;
-
-      const modal = document.getElementById("videoModal");
-      const card = document.getElementById("videoModalCard");
-      const mount = document.getElementById("modalPlayerMount");
-
-      document.getElementById("modalVideoTitle").textContent = item.title;
-      document.getElementById("modalVideoSpecs").textContent = item.tag;
-      document.getElementById("modalExternalLink").href = `https://vimeo.com/${item.vimeoId}`;
-
-      if (item.aspect === "9:16") {
-        card.className = "relative z-10 w-[84vw] max-w-[360px] overflow-hidden flex flex-col items-center my-auto cursor-default rounded-[8px] border border-white/15 bg-ink";
-        mount.className = "w-full aspect-[9/16] max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden mx-auto";
-      } else {
-        card.className = "relative z-10 w-[92vw] max-w-4xl overflow-hidden flex flex-col items-center my-auto cursor-default rounded-[8px] border border-white/15 bg-ink";
-        mount.className = "w-full aspect-video max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden";
+      var tabs = document.querySelectorAll('.filter-tab');
+      for (var i = 0; i < tabs.length; i++) {
+        var isMatch = tabs[i].getAttribute('data-filter') === cat;
+        tabs[i].className = isMatch
+          ? 'filter-tab px-3.5 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors'
+          : 'filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors';
       }
 
-      const embedUrl = `https://player.vimeo.com/video/${item.vimeoId}?autoplay=1&title=0&byline=0&portrait=0&badge=0&dnt=1`;
-      mount.innerHTML = `<iframe src="${embedUrl}" class="w-full h-full border-0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" allowfullscreen></iframe>`;
+      var cards = document.querySelectorAll('#portfolioGrid article');
+      for (var j = 0; j < cards.length; j++) {
+        var cardCat = cards[j].getAttribute('data-category');
+        cards[j].style.display = (cat === 'all' || cardCat === cat) ? 'flex' : 'none';
+      }
+    }
 
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
+    function openVideoPlayer(vimeoId, title, specs, aspect) {
+      var modal = document.getElementById('videoModal');
+      var card = document.getElementById('videoModalCard');
+      var mount = document.getElementById('modalPlayerMount');
+      var frame = document.getElementById('vimeoFrame');
+
+      document.getElementById('modalVideoTitle').textContent = title;
+      document.getElementById('modalVideoSpecs').textContent = specs;
+      document.getElementById('modalExternalLink').href = 'https://vimeo.com/' + vimeoId;
+
+      if (aspect === '9:16') {
+        card.className = 'relative z-10 w-[84vw] max-w-[360px] overflow-hidden flex flex-col items-center my-auto cursor-default rounded-[8px] border border-white/15 bg-ink';
+        mount.className = 'w-full aspect-[9/16] max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden mx-auto';
+      } else {
+        card.className = 'relative z-10 w-[92vw] max-w-4xl overflow-hidden flex flex-col items-center my-auto cursor-default rounded-[8px] border border-white/15 bg-ink';
+        mount.className = 'w-full aspect-video max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden';
+      }
+
+      frame.src = 'https://player.vimeo.com/video/' + vimeoId + '?autoplay=1&title=0&byline=0&portrait=0&badge=0&dnt=1';
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
     }
 
     function closeVideoModal() {
-      const modal = document.getElementById("videoModal");
-      document.getElementById("modalPlayerMount").innerHTML = "";
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
+      var modal = document.getElementById('videoModal');
+      var frame = document.getElementById('vimeoFrame');
+      frame.src = 'about:blank';
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
     }
 
     function copyEmail() {
-      const email = "framehouse24@gmail.com";
+      var email = 'framehouse24@gmail.com';
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(email).then(() => showToast("Copied framehouse24@gmail.com"));
+        navigator.clipboard.writeText(email).then(function () {
+          showToast('Copied framehouse24@gmail.com');
+        });
       } else {
-        const tmp = document.createElement("textarea");
+        var tmp = document.createElement('textarea');
         tmp.value = email;
         document.body.appendChild(tmp);
         tmp.select();
-        document.execCommand("copy");
+        document.execCommand('copy');
         document.body.removeChild(tmp);
-        showToast("Copied framehouse24@gmail.com");
+        showToast('Copied framehouse24@gmail.com');
       }
     }
 
     function showToast(msg) {
-      const toast = document.getElementById("toast");
-      document.getElementById("toastText").textContent = msg;
-      toast.classList.remove("hidden");
-      toast.classList.add("flex");
-      setTimeout(() => {
-        toast.classList.add("hidden");
-        toast.classList.remove("flex");
+      var toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(function () {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
       }, 2500);
     }
 
-    // Upgrade thumbnails via Vimeo's official oEmbed API when online
-    function hydrateVimeoThumbnails() {
-      VIDEOS.forEach((item) => {
-        fetch(`https://vimeo.com/api/oembed.json?url=${encodeURIComponent("https://vimeo.com/" + item.vimeoId)}&width=1280`)
-          .then((res) => (res.ok ? res.json() : null))
-          .then((data) => {
+    function upgradeVimeoThumbnails() {
+      var ids = ['1254951314', '1254950326', '1254950864', '1254953379', '1254953664', '1254949654', '1254940564', '1254951894'];
+      ids.forEach(function (id) {
+        fetch('https://vimeo.com/api/oembed.json?url=https%3A%2F%2Fvimeo.com%2F' + id + '&width=1280')
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (data) {
             if (data && data.thumbnail_url) {
-              thumbCache[item.vimeoId] = data.thumbnail_url;
-              document.querySelectorAll(`[data-vimeo-thumb="${item.vimeoId}"]`).forEach((img) => {
-                img.src = data.thumbnail_url;
-              });
+              var imgs = document.querySelectorAll('[data-vimeo-thumb="' + id + '"]');
+              for (var i = 0; i < imgs.length; i++) {
+                imgs[i].src = data.thumbnail_url;
+                imgs[i].style.opacity = '1';
+              }
             }
           })
-          .catch(() => {});
+          .catch(function () {});
       });
     }
 
-    window.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeVideoModal();
+    window.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeVideoModal();
     });
 
-    // Run immediately on load
-    renderPortfolio();
-    hydrateVimeoThumbnails();
+    upgradeVimeoThumbnails();
   </script>
 
 </body>
