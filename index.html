@@ -3,48 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Frame House — Video Editing & Motion Design by Zayan Fahad</title>
-  <meta name="description" content="Retention-focused video editing, SaaS product explainers, and custom After Effects motion graphics by Zayan Fahad. Hands-on Premiere Pro & After Effects post-production with 48-hour turnaround.">
+  <title>Frame House — Video Editing & Motion Design</title>
+  <meta name="description" content="Retention-focused YouTube editing, SaaS product explainers, and custom After Effects motion graphics by Zayan Fahad. 48-hour turnaround.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A0A0A'/%3E%3Cpath d='M16 20 L32 9 L48 20 L48 27 L32 16 L16 27 Z' fill='%23FFFFFF'/%3E%3Cpath d='M16 32 L24 26.5 L24 54 L16 54 Z M40 26.5 L48 32 L48 54 L40 54 Z' fill='%23FFFFFF'/%3E%3Crect x='23' y='37' width='18' height='7' fill='%23FFFFFF'/%3E%3Cpath d='M44 8 H56 V20 H52 V12 H44 Z' fill='%23DF4722'/%3E%3C/svg%3E">
 
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Plus Jakarta Sans, Instrument Serif & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- FontAwesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <script>
-    window.FALLBACK_PORTRAIT_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
-      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
-        <rect width="400" height="500" fill="#F7F7F5"/>
-        <rect x="20" y="20" width="360" height="460" fill="none" stroke="#E6E6E2" stroke-width="2"/>
-        <text x="200" y="268" text-anchor="middle" fill="#0A0A0A" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="84" letter-spacing="-2">ZF</text>
-        <rect x="180" y="296" width="40" height="4" fill="#DF4722"/>
-      </svg>`
-    );
-
-    window.FALLBACK_VIDEO_THUMB = "data:image/svg+xml;utf8," + encodeURIComponent(
-      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
-        <rect width="1280" height="720" fill="#0B0F1A"/>
-        <rect x="48" y="48" width="1184" height="624" fill="none" stroke="#1F2937" stroke-width="2"/>
-        <text x="640" y="370" text-anchor="middle" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="6">FRAME HOUSE</text>
-      </svg>`
-    );
-
-    window.handleAvatarError = function (img) {
-      if (window.SAVED_PROFILE_PHOTO && img.src !== window.SAVED_PROFILE_PHOTO) {
-        img.src = window.SAVED_PROFILE_PHOTO;
-        return;
-      }
-      img.onerror = null;
-      img.src = window.FALLBACK_PORTRAIT_SVG;
-    };
-  </script>
 
   <script>
     tailwind.config = {
@@ -70,36 +38,12 @@
   </script>
 
   <style>
-    :root {
-      --canvas: #FFFFFF;
-      --surface: #F7F7F5;
-      --hairline: #E6E6E2;
-      --ink: #0A0A0A;
-      --muted: #575752;
-      --vermilion: #DF4722;
-    }
-
     body {
-      background-color: var(--canvas);
-      color: var(--ink);
+      background-color: #FFFFFF;
+      color: #0A0A0A;
       font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
-    }
-
-    @keyframes fhMarquee {
-      0% { transform: translateX(0%); }
-      100% { transform: translateX(-50%); }
-    }
-
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      animation: fhMarquee 46s linear infinite;
-    }
-
-    .marquee-wrap:hover .marquee-track {
-      animation-play-state: paused;
     }
 
     .work-card {
@@ -114,14 +58,11 @@
 </head>
 <body class="bg-canvas text-ink selection:bg-vermilion selection:text-white">
 
-  <!-- ======================================================================== -->
-  <!-- STICKY HEADER                                                            -->
-  <!-- ======================================================================== -->
+  <!-- HEADER -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-hairline">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[74px] flex items-center justify-between gap-4">
-
-      <a href="#" class="flex items-center gap-3 sm:gap-3.5 focus:outline-none shrink-0" aria-label="Frame House Home">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 116" role="img" aria-label="FRAMEHOUSE" class="h-[24px] sm:h-[32px] w-auto text-ink block shrink-0">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 shrink-0" aria-label="Frame House Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 116" role="img" aria-label="FRAMEHOUSE" class="h-[22px] sm:h-[26px] w-auto text-ink block shrink-0">
           <path d="M0 26 H38 V37 H12 V63 H34 V74 H12 V112 H0 Z" fill="currentColor"></path>
           <path fill-rule="evenodd" d="M45 26 H68 C79 26 85 32 85 43 V57 C85 65 81 70 75 72 L87 112 H74.5 L63.5 74 H57 V112 H45 Z M57 37 H67 C71.5 37 73 39.5 73 45 V55 C73 60.5 71.5 63 67 63 H57 Z" fill="currentColor"></path>
           <path fill-rule="evenodd" d="M109 26 H122 L139 112 H126.8 L122.6 91 H108.4 L104.2 112 H92 Z M115.5 44 L110.5 80 H120.5 Z" fill="currentColor"></path>
@@ -138,125 +79,51 @@
           <path d="M489 5 H515 V31 H508 V12 H489 Z" fill="#DF4722"></path>
         </svg>
         <span class="hidden sm:inline-block h-4 w-px bg-hairline"></span>
-        <span class="hidden sm:inline-block font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-muted whitespace-nowrap">
-          EDITING & MOTION
+        <span class="hidden sm:inline-block font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-muted">
+          ZAYAN FAHAD
         </span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-[13px] font-medium text-muted">
-        <a href="#work" class="hover:text-ink transition-colors">Work</a>
-        <a href="#process" class="hover:text-ink transition-colors">Process</a>
-        <a href="#about" class="hover:text-ink transition-colors">About</a>
-      </nav>
-
       <div class="flex items-center gap-2.5 shrink-0">
-        <a href="#brief" class="px-4 py-2.5 rounded-[6px] bg-ink hover:bg-vermilion text-white text-xs sm:text-[13px] font-semibold transition-colors whitespace-nowrap">
-          Start a Project
-        </a>
-        <button type="button" onclick="toggleMobileMenu()" class="md:hidden w-10 h-10 rounded-[6px] border border-hairline bg-white text-ink flex items-center justify-center" aria-label="Toggle navigation menu">
-          <i class="fa-solid fa-bars text-sm"></i>
+        <button type="button" onclick="copyEmail()" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-[6px] bg-white hover:bg-surface border border-hairline text-ink font-mono text-[11px] font-medium transition-colors">
+          <i class="fa-regular fa-copy text-[10px] text-muted"></i>
+          <span>framehouse24@gmail.com</span>
         </button>
+        <a href="mailto:framehouse24@gmail.com?subject=Video%20Editing%20Project%20Inquiry" class="px-4 py-2 rounded-[6px] bg-ink hover:bg-vermilion text-white text-xs font-semibold transition-colors whitespace-nowrap">
+          Email Me →
+        </a>
       </div>
-    </div>
-
-    <div id="mobileMenu" class="hidden md:hidden border-t border-hairline bg-white px-5 py-4 space-y-2 text-sm font-medium text-ink">
-      <a href="#work" onclick="toggleMobileMenu()" class="block py-2 hover:text-vermilion">Work</a>
-      <a href="#process" onclick="toggleMobileMenu()" class="block py-2 hover:text-vermilion">Process</a>
-      <a href="#about" onclick="toggleMobileMenu()" class="block py-2 hover:text-vermilion">About</a>
     </div>
   </header>
 
-  <!-- ======================================================================== -->
-  <!-- 1. COMPACT EDITORIAL HERO SECTION                                        -->
-  <!-- ======================================================================== -->
-  <section class="pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-    <div class="max-w-3xl text-left">
-      <p class="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-muted mb-4 flex items-center gap-2">
+  <!-- COMPACT INTRO + IMMEDIATE WORK GRID -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-20">
+
+    <!-- Compact Top Pitch -->
+    <div class="max-w-3xl pb-10">
+      <p class="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-muted mb-3 flex items-center gap-2">
         <span class="w-1.5 h-1.5 rounded-full bg-vermilion inline-block"></span>
-        <span>VIDEO EDITOR & MOTION DESIGNER — PREMIERE PRO + AFTER EFFECTS</span>
+        <span>PREMIERE PRO & AFTER EFFECTS • 48-HOUR TURNAROUND</span>
       </p>
 
-      <h1 data-editable="heroHeadline" class="text-3xl sm:text-5xl lg:text-[56px] font-bold tracking-tight text-ink leading-[1.06]">
-        Retention editing & custom <span class="font-serif italic font-normal text-ink">motion graphics</span> built to hold attention.
+      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-ink leading-[1.08]">
+        Retention editing & custom <span class="font-serif italic font-normal">motion graphics</span> for YouTube & SaaS.
       </h1>
 
-      <p data-editable="heroSubheadline" class="mt-5 text-sm sm:text-base lg:text-[17px] text-muted leading-relaxed max-w-2xl">
-        I edit high-retention YouTube videos, SaaS product explainers, and short-form cuts hands-on in Premiere Pro and After Effects—helping founders, creators, and agencies ship sharper videos on a 48-hour turnaround.
+      <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed max-w-2xl">
+        Direct 1-on-1 post-production by Zayan Fahad. Available for SaaS launch explainers, long-form YouTube cuts, paid test edits, and agency overflow.
       </p>
-
-      <div class="mt-8 flex flex-wrap items-center gap-3">
-        <a href="#work" class="px-5 py-3 rounded-[6px] bg-vermilion hover:bg-vermilionDark text-white text-xs sm:text-sm font-semibold transition-colors inline-flex items-center gap-2">
-          <span>Watch Selected Work</span>
-          <span>↓</span>
-        </a>
-        <a href="#brief" class="px-5 py-3 rounded-[6px] bg-white hover:bg-surface border border-hairline text-ink text-xs sm:text-sm font-semibold transition-colors inline-flex items-center gap-2">
-          <span>Book a Paid Test Cut</span>
-          <span>→</span>
-        </a>
-      </div>
-
-      <div class="mt-10 pt-7 border-t border-hairline grid grid-cols-3 gap-4 sm:gap-8 max-w-xl">
-        <div>
-          <div class="text-xl sm:text-2xl font-bold text-ink tracking-tight">48 Hours</div>
-          <div class="text-[11px] sm:text-xs text-muted mt-1">First draft turnaround</div>
-        </div>
-        <div class="border-l border-hairline pl-4 sm:pl-6">
-          <div class="text-xl sm:text-2xl font-bold text-ink tracking-tight">3+ Years</div>
-          <div class="text-[11px] sm:text-xs text-muted mt-1">Premiere Pro & After Effects</div>
-        </div>
-        <div class="border-l border-hairline pl-4 sm:pl-6">
-          <div class="text-xl sm:text-2xl font-bold text-ink tracking-tight">Direct 1-on-1</div>
-          <div class="text-[11px] sm:text-xs text-muted mt-1">Zero subcontracting</div>
-        </div>
-      </div>
     </div>
-  </section>
 
-  <!-- ======================================================================== -->
-  <!-- 2. CAPABILITIES MARQUEE                                                  -->
-  <!-- ======================================================================== -->
-  <section class="marquee-wrap border-y border-hairline bg-surface py-3.5 overflow-hidden select-none" aria-label="Editing and Motion Capabilities">
-    <div class="marquee-track flex items-center font-mono text-[11px] sm:text-xs font-medium uppercase tracking-[0.18em] text-muted">
-      <div class="flex items-center">
-        <span class="px-6">SAAS PRODUCT EXPLAINERS</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">AFTER EFFECTS MOTION GRAPHICS</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">YOUTUBE RETENTION EDITING</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">3D UI & DATA ANIMATION</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">SOUND DESIGN & VOCAL MIXING</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">SHORT-FORM CUTDOWNS</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">COLOR GRADING</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">AGENCY OVERFLOW SUPPORT</span><span class="text-vermilion text-[8px]">•</span>
-      </div>
-      <div class="flex items-center" aria-hidden="true">
-        <span class="px-6">SAAS PRODUCT EXPLAINERS</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">AFTER EFFECTS MOTION GRAPHICS</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">YOUTUBE RETENTION EDITING</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">3D UI & DATA ANIMATION</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">SOUND DESIGN & VOCAL MIXING</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">SHORT-FORM CUTDOWNS</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">COLOR GRADING</span><span class="text-vermilion text-[8px]">•</span>
-        <span class="px-6">AGENCY OVERFLOW SUPPORT</span><span class="text-vermilion text-[8px]">•</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================== -->
-  <!-- 3. SELECTED WORK (RANKED BEST TO LOWEST)                                 -->
-  <!-- ======================================================================== -->
-  <section id="work" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-hairline">
-      <div>
-        <p class="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-muted mb-2">
-          SELECTED WORK
-        </p>
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
-          Featured Cuts & Motion Design
-        </h2>
+    <!-- Filter Bar -->
+    <div id="work" class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-hairline">
+      <div class="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-ink">
+        Selected Work (Best First)
       </div>
 
       <div class="flex flex-wrap items-center gap-1.5">
         <button type="button" onclick="filterPortfolio('all')" data-filter="all" class="filter-tab px-3.5 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors">
-          All Work (<span id="count-all">8</span>)
+          All (<span id="count-all">8</span>)
         </button>
         <button type="button" onclick="filterPortfolio('saas-motion')" data-filter="saas-motion" class="filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">
           SaaS & Motion (<span id="count-saas-motion">2</span>)
@@ -265,318 +132,51 @@
           YouTube Long-Form (<span id="count-talking-head">4</span>)
         </button>
         <button type="button" onclick="filterPortfolio('short-form')" data-filter="short-form" class="filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">
-          Short-Form & Cuts (<span id="count-short-form">2</span>)
+          Short-Form (<span id="count-short-form">2</span>)
         </button>
       </div>
     </div>
 
-    <div id="portfolioGrid" class="pt-10"></div>
-  </section>
+    <!-- 3-Column Portfolio Grid -->
+    <div id="portfolioGrid" class="pt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
-  <!-- ======================================================================== -->
-  <!-- 4. PROCESS & ENGAGEMENT                                                  -->
-  <!-- ======================================================================== -->
-  <section id="process" class="py-16 sm:py-24 bg-surface border-y border-hairline">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="max-w-xl mb-10">
-        <p class="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-muted mb-2">
-          WORKFLOW
+    <!-- Direct Contact Strip -->
+    <section id="contact" class="mt-16 p-7 sm:p-10 rounded-[10px] bg-surface border border-hairline flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="max-w-xl">
+        <p class="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-vermilion mb-2">
+          AVAILABLE FOR WORK
         </p>
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
-          Fast, Clean Post-Production
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-ink">
+          Start with a single paid test cut or a 45s SaaS explainer.
         </h2>
+        <p class="mt-2 text-xs sm:text-sm text-muted">
+          Send your raw footage, channel, or product link. I reply personally within a few hours.
+        </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-hairline bg-white">
-        <div class="p-6 sm:p-7 border-r border-b border-hairline">
-          <div class="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-vermilion mb-3">01</div>
-          <h3 class="text-sm font-bold text-ink mb-2">Footage & Direction</h3>
-          <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
-            Drop your raw footage, screen recordings, or brand kit into a shared folder along with any reference links.
-          </p>
-        </div>
-
-        <div class="p-6 sm:p-7 border-r border-b border-hairline">
-          <div class="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-vermilion mb-3">02</div>
-          <h3 class="text-sm font-bold text-ink mb-2">Hook & Retention Cut</h3>
-          <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
-            Tight dialogue assembly, invisible J-cuts, and a sharpened 0–30s intro designed to stop early drop-offs.
-          </p>
-        </div>
-
-        <div class="p-6 sm:p-7 border-r border-b border-hairline">
-          <div class="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-vermilion mb-3">03</div>
-          <h3 class="text-sm font-bold text-ink mb-2">Motion Graphics & Sound</h3>
-          <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
-            Custom After Effects UI animations, kinetic callouts, timed B-roll, sound design, and balanced vocal leveling.
-          </p>
-        </div>
-
-        <div class="p-6 sm:p-7 border-r border-b border-hairline">
-          <div class="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-vermilion mb-3">04</div>
-          <h3 class="text-sm font-bold text-ink mb-2">48-Hour Review & Final</h3>
-          <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
-            First cut delivered within 48 hours for direct 1-on-1 async notes, followed by two revision rounds and final export.
-          </p>
-        </div>
-      </div>
-
-      <div class="mt-16 pt-14 border-t border-hairline">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-          <div>
-            <p class="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-muted mb-2">
-              ENGAGEMENT
-            </p>
-            <h3 class="text-xl sm:text-2xl font-bold tracking-tight text-ink">
-              Flexible Ways to Work Together
-            </h3>
-          </div>
-          <p class="font-mono text-xs text-muted">
-            Direct 1-on-1 async workflow • Zero subcontracting
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="p-7 sm:p-8 rounded-[8px] bg-white border border-hairline flex flex-col justify-between">
-            <div>
-              <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-vermilion">LOW-RISK START</span>
-              <h4 class="text-xl font-bold text-ink mt-2">Single Paid Test Cut or SaaS Explainer</h4>
-              <p class="mt-3 text-xs sm:text-sm text-muted leading-relaxed">
-                Start with one real project—a YouTube edit, short-form pack, or 45-second SaaS launch explainer—before committing to anything ongoing.
-              </p>
-              <ul class="mt-5 pt-5 border-t border-hairline space-y-2.5 text-xs sm:text-[13px] text-ink">
-                <li class="flex items-start gap-2.5"><span class="text-vermilion font-bold">—</span><span>0–30s hook tightening & clean retention pacing</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-vermilion font-bold">—</span><span>Custom After Effects motion graphics, UI animation & SFX</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-vermilion font-bold">—</span><span>48-hour first draft with 2 rounds of revisions included</span></li>
-              </ul>
-            </div>
-            <div class="mt-7 pt-5 border-t border-hairline">
-              <a href="#brief" onclick="selectEngagementAndScroll(event, 'Single Paid Test Cut')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-[6px] bg-ink hover:bg-vermilion text-white text-xs font-semibold transition-colors">
-                <span>Book a Paid Test Cut</span>
-                <span>→</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="p-7 sm:p-8 rounded-[8px] bg-white border border-hairline flex flex-col justify-between">
-            <div>
-              <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">CREATORS & AGENCIES</span>
-              <h4 class="text-xl font-bold text-ink mt-2">Ongoing Retainer or White-Label Overflow</h4>
-              <p class="mt-3 text-xs sm:text-sm text-muted leading-relaxed">
-                Need a dependable Premiere Pro & After Effects editor on your bench? Plug me into your weekly creator upload schedule or agency overflow queue.
-              </p>
-              <ul class="mt-5 pt-5 border-t border-hairline space-y-2.5 text-xs sm:text-[13px] text-ink">
-                <li class="flex items-start gap-2.5"><span class="text-vermilion font-bold">—</span><span>Consistent 48-hour first drafts on every deadline</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-vermilion font-bold">—</span><span>Matches your client's existing style guide or builds a new one</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-vermilion font-bold">—</span><span>Clean Premiere / AE project files available on request</span></li>
-              </ul>
-            </div>
-            <div class="mt-7 pt-5 border-t border-hairline">
-              <a href="#brief" onclick="selectEngagementAndScroll(event, 'Ongoing / Agency Overflow')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-[6px] bg-white hover:bg-surface border border-ink text-ink text-xs font-semibold transition-colors">
-                <span>Discuss Ongoing Scope</span>
-                <span>→</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ======================================================================== -->
-  <!-- 5. ABOUT ZAYAN FAHAD                                                     -->
-  <!-- ======================================================================== -->
-  <section id="about" class="py-16 sm:py-24 bg-white border-b border-hairline">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-12">
-
-        <div class="w-[240px] sm:w-[260px] shrink-0">
-          <div class="aspect-[4/5] w-full rounded-[6px] border border-hairline bg-surface overflow-hidden">
-            <img id="aboutPortraitImg" data-profile-img="" src="avatar.jpg" alt="Zayan Fahad" onerror="handleAvatarError(this)" class="w-full h-full object-cover object-top">
-          </div>
-        </div>
-
-        <div class="flex-1">
-          <p class="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-muted mb-2">
-            ABOUT — FRAME HOUSE
-          </p>
-          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
-            Zayan Fahad
-          </h2>
-
-          <div class="mt-4 space-y-3.5 text-sm sm:text-[15px] text-muted leading-relaxed">
-            <p data-editable="aboutBio1">I'm a freelance video editor and motion designer with 3+ years of hands-on experience in Adobe Premiere Pro and After Effects. I run Frame House solo—meaning every cut, 3D UI animation, and sound mix is built directly by me without agency middlemen or subcontracting.</p>
-            <p data-editable="aboutBio2">Whether you're a SaaS founder launching a new product, a YouTuber tightening retention, or an agency needing a reliable overflow editor who hits 48-hour turnarounds without hand-holding, we work directly 1-on-1 from raw footage to final export.</p>
-          </div>
-
-          <div class="mt-6 pt-5 border-t border-hairline flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-xs text-ink">
-            <span>Premiere Pro & After Effects</span>
-            <span class="text-hairline">|</span>
-            <span>48-Hour First Drafts</span>
-            <span class="text-hairline">|</span>
-            <span>Direct 1-on-1 Workflow</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================== -->
-  <!-- 6. SEND A PROJECT BRIEF                                                  -->
-  <!-- ======================================================================== -->
-  <section id="brief" class="py-16 sm:py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="pb-8 border-b border-hairline">
-      <p class="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-muted mb-2">
-        START A PROJECT
-      </p>
-      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
-        Send a Project Brief
-      </h2>
-      <p class="mt-1.5 text-xs sm:text-sm text-muted">
-        Tell me what you're shipping and I'll reply within a few hours with a clear turnaround and quote.
-      </p>
-    </div>
-
-    <div id="inquiryFormWrap" class="mt-8">
-      <form id="projectBriefForm" onsubmit="handleBriefSubmit(event)" class="space-y-6">
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <div>
-            <label class="block text-xs font-semibold text-ink mb-2.5">1. Starting Point</label>
-            <div class="flex flex-wrap gap-2">
-              <button type="button" onclick="selectStartOption('Single Paid Test Cut')" class="start-opt-btn px-3.5 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors">Single Paid Test Cut</button>
-              <button type="button" onclick="selectStartOption('Ongoing / Agency Overflow')" class="start-opt-btn px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">Ongoing / Agency Overflow</button>
-            </div>
-          </div>
-
-          <div>
-            <label class="block text-xs font-semibold text-ink mb-2.5">2. Primary Format</label>
-            <div class="flex flex-wrap gap-2">
-              <button type="button" onclick="selectFormatOption('SaaS & Motion Explainer')" class="format-opt-btn px-3 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors">SaaS & Motion Explainer</button>
-              <button type="button" onclick="selectFormatOption('YouTube Long-Form')" class="format-opt-btn px-3 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">YouTube Long-Form</button>
-              <button type="button" onclick="selectFormatOption('Short-Form & Reels')" class="format-opt-btn px-3 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">Short-Form & Reels</button>
-              <button type="button" onclick="selectFormatOption('Agency Overflow')" class="format-opt-btn px-3 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors">Agency Overflow</button>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold text-ink mb-2.5">3. Optional Add-Ons</label>
-          <div class="flex flex-wrap gap-2">
-            <button type="button" onclick="toggleAddon('Custom AE Motion Graphics')" data-addon="Custom AE Motion Graphics" class="addon-btn px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink inline-flex items-center gap-1.5 transition-colors">
-              <i class="fa-solid fa-plus text-[10px]"></i><span>Custom AE Motion Graphics</span>
-            </button>
-            <button type="button" onclick="toggleAddon('Shorts Cutdowns')" data-addon="Shorts Cutdowns" class="addon-btn px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink inline-flex items-center gap-1.5 transition-colors">
-              <i class="fa-solid fa-plus text-[10px]"></i><span>Shorts Cutdowns</span>
-            </button>
-            <button type="button" onclick="toggleAddon('48h Priority Rush')" data-addon="48h Priority Rush" class="addon-btn px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink inline-flex items-center gap-1.5 transition-colors">
-              <i class="fa-solid fa-plus text-[10px]"></i><span>48h Priority Rush</span>
-            </button>
-            <button type="button" onclick="toggleAddon('Pr / AE Source Files')" data-addon="Pr / AE Source Files" class="addon-btn px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink inline-flex items-center gap-1.5 transition-colors">
-              <i class="fa-solid fa-plus text-[10px]"></i><span>Pr / AE Source Files</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label for="briefName" class="block text-xs font-semibold text-ink mb-1.5">Name, Company, or Channel URL *</label>
-            <input id="briefName" type="text" required placeholder="Alex Rivera / youtube.com/@alex" class="w-full px-3.5 py-2.5 rounded-[6px] bg-surface border border-hairline text-sm text-ink focus:outline-none focus:border-ink focus:bg-white transition-colors">
-          </div>
-          <div>
-            <label for="briefEmail" class="block text-xs font-semibold text-ink mb-1.5">Your Email *</label>
-            <input id="briefEmail" type="email" required placeholder="alex@company.com" class="w-full px-3.5 py-2.5 rounded-[6px] bg-surface border border-hairline text-sm text-ink focus:outline-none focus:border-ink focus:bg-white transition-colors">
-          </div>
-        </div>
-
-        <div>
-          <label for="briefNotes" class="block text-xs font-semibold text-ink mb-1.5">Project Notes *</label>
-          <textarea id="briefNotes" rows="4" required oninput="markNotesEdited()" placeholder="Share your channel or product link, target video length, deadline, or reference style..." class="w-full px-3.5 py-3 rounded-[6px] bg-surface border border-hairline text-sm text-ink focus:outline-none focus:border-ink focus:bg-white transition-colors leading-relaxed"></textarea>
-        </div>
-
-        <div class="pt-1">
-          <button id="submitBriefBtn" type="submit" class="px-6 py-3 rounded-[6px] bg-vermilion hover:bg-vermilionDark text-white text-xs sm:text-sm font-semibold transition-colors inline-flex items-center gap-2">
-            <span>Send Project Brief</span>
-            <span>→</span>
-          </button>
-        </div>
-      </form>
-    </div>
-
-    <div id="inquiryConfirmation" class="hidden mt-8 p-6 sm:p-8 rounded-[8px] bg-surface border border-hairline">
-      <div class="flex items-center gap-2 text-vermilion text-xs font-bold uppercase tracking-[0.16em] mb-2">
-        <i class="fa-solid fa-check"></i>
-        <span>Brief Ready</span>
-      </div>
-      <h3 class="text-xl font-bold text-ink">Thank you — Zayan replies personally within a few hours.</h3>
-      <p class="mt-1.5 text-sm text-muted">Click below if you'd like to send a copy directly via your email app as well.</p>
-
-      <div id="confirmationSummary" class="mt-5 p-4 rounded-[6px] bg-white border border-hairline text-xs text-muted space-y-1.5"></div>
-
-      <div class="mt-6 flex flex-wrap items-center gap-3">
-        <button type="button" onclick="resetInquiryForm()" class="px-4 py-2.5 rounded-[6px] bg-ink hover:bg-vermilion text-white text-xs font-semibold transition-colors">
-          Send Another Brief
-        </button>
-        <a id="fallbackMailtoBtn" href="#" class="px-4 py-2.5 rounded-[6px] bg-white hover:bg-surface border border-hairline text-ink text-xs font-semibold transition-colors inline-flex items-center gap-1.5">
-          <i class="fa-regular fa-envelope text-[11px]"></i>
-          <span>Open in Email App</span>
+      <div class="flex flex-wrap items-center gap-3 shrink-0">
+        <a href="mailto:framehouse24@gmail.com?subject=Video%20Editing%20%2F%20Motion%20Project" class="px-5 py-3 rounded-[6px] bg-vermilion hover:bg-vermilionDark text-white text-xs sm:text-sm font-semibold transition-colors inline-flex items-center gap-2">
+          <i class="fa-regular fa-envelope"></i>
+          <span>Email framehouse24@gmail.com</span>
         </a>
+        <button type="button" onclick="copyEmail()" class="px-4 py-3 rounded-[6px] bg-white hover:bg-canvas border border-hairline hover:border-ink text-ink text-xs sm:text-sm font-semibold transition-colors inline-flex items-center gap-2">
+          <i class="fa-regular fa-copy text-xs"></i>
+          <span>Copy Email</span>
+        </button>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ======================================================================== -->
-  <!-- 7. FOOTER                                                                -->
-  <!-- ======================================================================== -->
-  <footer class="bg-surface border-t border-hairline text-ink">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+  </main>
 
-      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 border-b border-hairline">
-        <div class="flex items-center gap-3.5">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 116" role="img" aria-label="FRAMEHOUSE" class="h-[26px] sm:h-[28px] w-auto text-ink block shrink-0">
-            <path d="M0 26 H38 V37 H12 V63 H34 V74 H12 V112 H0 Z" fill="currentColor"></path>
-            <path fill-rule="evenodd" d="M45 26 H68 C79 26 85 32 85 43 V57 C85 65 81 70 75 72 L87 112 H74.5 L63.5 74 H57 V112 H45 Z M57 37 H67 C71.5 37 73 39.5 73 45 V55 C73 60.5 71.5 63 67 63 H57 Z" fill="currentColor"></path>
-            <path fill-rule="evenodd" d="M109 26 H122 L139 112 H126.8 L122.6 91 H108.4 L104.2 112 H92 Z M115.5 44 L110.5 80 H120.5 Z" fill="currentColor"></path>
-            <path d="M146 26 H162 L174.5 83 L187 26 H203 V112 H192 V54 L179.5 112 H169.5 L157 54 V112 H146 Z" fill="currentColor"></path>
-            <path d="M211 26 H249 V37 H223 V63 H244 V74 H223 V101 H249 V112 H211 Z" fill="currentColor"></path>
-            <path d="M257 18 L280 2 L303 18 L303 28 L280 12 L257 28 Z" fill="currentColor"></path>
-            <path d="M257 36.5 L269 28.2 L269 112 L257 112 Z" fill="currentColor"></path>
-            <path d="M291 28.2 L303 36.5 L303 112 L291 112 Z" fill="currentColor"></path>
-            <rect x="268" y="63" width="24" height="11" fill="currentColor"></rect>
-            <path fill-rule="evenodd" d="M332 25 C345.5 25 353 33.5 353 48 V90 C353 104.5 345.5 113 332 113 C318.5 113 311 104.5 311 90 V48 C311 33.5 318.5 25 332 25 Z M332 36 C325.5 36 323 40.5 323 48 V90 C323 97.5 325.5 102 332 102 C338.5 102 341 97.5 341 90 V48 C341 40.5 338.5 36 332 36 Z" fill="currentColor"></path>
-            <path d="M361 26 H373 V90 C373 97.5 375.5 102 382 102 C388.5 102 391 97.5 391 90 V26 H403 V90 C403 104.5 395.5 113 382 113 C368.5 113 361 104.5 361 90 Z" fill="currentColor"></path>
-            <path d="M439 48 V45 C439 39 436.5 36 431 36 C425.5 36 423 39 423 45 V49 C423 55 426.5 58 435 62 C446 67 451 73 451 86 V91 C451 105 443.5 113 431 113 C418.5 113 411 105 411 91 V86 H423 V91 C423 98 425.5 102 431 102 C436.5 102 439 98 439 91 V86 C439 78.5 435.5 75.5 427 71.5 C416 66.5 411 60.5 411 49 V45 C411 32.5 418.5 25 431 25 C443.5 25 451 32.5 451 45 V48 Z" fill="currentColor"></path>
-            <path d="M459 26 H497 V37 H471 V63 H492 V74 H471 V101 H497 V112 H459 Z" fill="currentColor"></path>
-            <path d="M489 5 H515 V31 H508 V12 H489 Z" fill="#DF4722"></path>
-          </svg>
-          <span class="h-4 w-px bg-hairline"></span>
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-muted">EDITING & MOTION</span>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-muted">
-          <a href="#work" class="hover:text-ink transition-colors">Work</a>
-          <a href="#process" class="hover:text-ink transition-colors">Process</a>
-          <a href="#about" class="hover:text-ink transition-colors">About</a>
-          <a href="mailto:framehouse24@gmail.com" data-contact-email="" class="font-mono text-ink hover:text-vermilion transition-colors">framehouse24@gmail.com</a>
-        </div>
-      </div>
-
-      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[11px] text-muted">
-        <div id="secretAdminCopyright" onclick="handleSecretCopyrightClick()" class="select-none cursor-default">
-          © Frame House — Zayan Fahad
-        </div>
-        <a href="#" class="hover:text-ink transition-colors font-medium">Back to top ↑</a>
-      </div>
-
+  <!-- MINIMAL FOOTER -->
+  <footer class="border-t border-hairline bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-muted">
+      <span>© Frame House — Zayan Fahad</span>
+      <a href="mailto:framehouse24@gmail.com" class="font-mono text-ink hover:text-vermilion transition-colors">framehouse24@gmail.com</a>
     </div>
   </footer>
 
-  <!-- ======================================================================== -->
-  <!-- VIDEO MODAL PLAYER (CLEAN VIMEO & YOUTUBE EMBED SUPPORT)                 -->
-  <!-- ======================================================================== -->
+  <!-- VIDEO LIGHTBOX MODAL -->
   <div id="videoModal" onclick="closeVideoModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/90 backdrop-blur-sm cursor-pointer overflow-y-auto">
     <div id="videoModalCard" onclick="event.stopPropagation()" class="relative z-10 w-[92vw] max-w-4xl overflow-hidden flex flex-col items-center my-auto cursor-default rounded-[8px] border border-white/15 bg-ink">
 
@@ -592,10 +192,10 @@
 
         <div class="flex items-center gap-2 shrink-0">
           <a id="modalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[5px] bg-white/10 hover:bg-white/20 text-white text-[11px] font-medium transition-colors">
-            <span id="modalExternalLabel">Vimeo</span>
+            <span>Vimeo</span>
             <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
           </a>
-          <button type="button" onclick="closeVideoModal()" class="w-8 h-8 rounded-[5px] bg-white/10 hover:bg-vermilion text-white flex items-center justify-center transition-colors" aria-label="Close video modal">
+          <button type="button" onclick="closeVideoModal()" class="w-8 h-8 rounded-[5px] bg-white/10 hover:bg-vermilion text-white flex items-center justify-center transition-colors" aria-label="Close video">
             <i class="fa-solid fa-xmark text-xs"></i>
           </button>
         </div>
@@ -605,335 +205,99 @@
     </div>
   </div>
 
-  <!-- ======================================================================== -->
-  <!-- HIDDEN SITE MANAGER (Shift+M, #admin, or 3x Footer Copyright Click)      -->
-  <!-- ======================================================================== -->
-  <div id="adminModal" class="fixed inset-0 z-50 items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
-    <div class="w-full max-w-3xl bg-white border border-hairline rounded-[10px] overflow-hidden flex flex-col max-h-[90vh]">
-
-      <div class="px-6 py-4 bg-surface border-b border-hairline flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h3 class="font-bold text-ink text-sm">Frame House — Private Site Manager</h3>
-          <p class="text-[11px] text-muted">Hidden from visitors. Open via <code class="font-mono text-ink">Shift+M</code>, <code class="font-mono text-ink">#admin</code>, or 3x footer click.</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-1.5">
-          <button type="button" id="adminTabBtnVideos" onclick="switchAdminTab('videos')" class="px-3 py-1.5 rounded-[5px] text-xs font-semibold bg-ink text-white">Videos</button>
-          <button type="button" id="adminTabBtnBrand" onclick="switchAdminTab('brand')" class="px-3 py-1.5 rounded-[5px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink">Content & Brand</button>
-          <button type="button" id="adminTabBtnBriefs" onclick="switchAdminTab('briefs')" class="px-3 py-1.5 rounded-[5px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink">Briefs (<span id="briefsCountBadge">0</span>)</button>
-          <button type="button" id="adminTabBtnExport" onclick="switchAdminTab('export')" class="px-3 py-1.5 rounded-[5px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink">Export</button>
-          <button type="button" onclick="toggleAdminModal()" class="w-8 h-8 rounded-[5px] bg-white border border-hairline text-muted hover:text-ink flex items-center justify-center ml-1" aria-label="Close Site Manager">
-            <i class="fa-solid fa-xmark text-xs"></i>
-          </button>
-        </div>
-      </div>
-
-      <!-- TAB 1: VIDEOS -->
-      <div id="adminTabVideos" class="p-6 overflow-y-auto space-y-5 text-sm">
-        <form id="videoForm" onsubmit="handleSaveVideo(event)" class="p-4 rounded-[8px] bg-surface border border-hairline space-y-3">
-          <div class="flex items-center justify-between">
-            <span id="videoFormHeading" class="text-xs font-bold uppercase tracking-wider text-ink">+ Add Video</span>
-            <button type="button" id="cancelVideoEditBtn" onclick="resetVideoForm()" class="hidden text-xs font-semibold text-vermilion hover:underline">Cancel Edit</button>
-          </div>
-          <input type="hidden" id="editVideoId" value="">
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <input id="inputVideoTitle" type="text" required placeholder="Video Title *" class="px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-            <input id="inputVideoUrl" type="url" required placeholder="Vimeo / YouTube URL *" class="px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <select id="inputVideoCategory" class="px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink">
-              <option value="saas-motion">SaaS & Motion (16:9)</option>
-              <option value="talking-head">YouTube Long-Form (16:9)</option>
-              <option value="short-form">Short-Form & Cuts</option>
-            </select>
-            <input id="inputVideoTag" type="text" placeholder="Format Tag (e.g. SaaS Motion • 16:9)" class="px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-            <input id="inputVideoThumb" type="url" placeholder="Custom Thumbnail URL (Optional)" class="px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-          </div>
-
-          <input id="inputVideoNote" type="text" required placeholder="Concise 1-line edit note *" class="w-full px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-
-          <div class="flex justify-end">
-            <button type="submit" class="px-4 py-2 rounded-[5px] bg-vermilion hover:bg-vermilionDark text-white text-xs font-semibold transition-colors">
-              Save Video
-            </button>
-          </div>
-        </form>
-
-        <div>
-          <div class="flex items-center justify-between mb-2 text-xs">
-            <span class="font-bold uppercase tracking-wider text-ink">Portfolio Videos (<span id="adminVideoCount">8</span>)</span>
-            <button type="button" onclick="restoreDefaultVideos()" class="text-vermilion hover:underline font-medium">Reset to Default 8</button>
-          </div>
-          <div id="adminVideoList" class="space-y-2 max-h-64 overflow-y-auto pr-1"></div>
-        </div>
-      </div>
-
-      <!-- TAB 2: CONTENT & BRAND -->
-      <div id="adminTabBrand" class="p-6 overflow-y-auto space-y-5 text-sm hidden">
-        <div class="p-4 rounded-[8px] bg-surface border border-hairline flex items-center justify-between gap-3">
-          <div class="flex items-center gap-3 min-w-0">
-            <img data-profile-img="" src="avatar.jpg" alt="Portrait" onerror="handleAvatarError(this)" class="w-12 h-14 rounded-[4px] object-cover object-top border border-hairline bg-white shrink-0">
-            <div class="min-w-0">
-              <div class="text-xs font-bold text-ink">Portrait Photo (avatar.jpg)</div>
-              <p class="text-[11px] text-muted">Upload to bake your portrait directly into the exported index.html file.</p>
-            </div>
-          </div>
-          <input id="photoFileInput" type="file" accept="image/*" onchange="handlePortraitUpload(event)" class="hidden">
-          <button type="button" onclick="document.getElementById('photoFileInput').click()" class="px-3.5 py-2 rounded-[5px] bg-ink hover:bg-vermilion text-white text-[11px] font-semibold shrink-0 transition-colors">Upload Portrait</button>
-        </div>
-
-        <form onsubmit="handleSaveBrandSettings(event)" class="p-4 rounded-[8px] bg-surface border border-hairline space-y-3.5">
-          <div>
-            <label for="editHeroHeadline" class="block text-xs font-semibold text-ink mb-1">Hero Headline (HTML allowed for italic serif span)</label>
-            <input id="editHeroHeadline" type="text" class="w-full px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-          </div>
-
-          <div>
-            <label for="editHeroSubheadline" class="block text-xs font-semibold text-ink mb-1">Hero Subheadline</label>
-            <textarea id="editHeroSubheadline" rows="2" class="w-full px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink"></textarea>
-          </div>
-
-          <div>
-            <label for="editAboutBio1" class="block text-xs font-semibold text-ink mb-1">About Bio — Paragraph 1</label>
-            <textarea id="editAboutBio1" rows="2" class="w-full px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink"></textarea>
-          </div>
-
-          <div>
-            <label for="editAboutBio2" class="block text-xs font-semibold text-ink mb-1">About Bio — Paragraph 2</label>
-            <textarea id="editAboutBio2" rows="2" class="w-full px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink"></textarea>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label for="editContactEmail" class="block text-xs font-semibold text-ink mb-1">Footer Contact Email</label>
-              <input id="editContactEmail" type="email" required class="w-full px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-            </div>
-            <div>
-              <label for="editWebhookUrl" class="block text-xs font-semibold text-ink mb-1">Formspree / Web3Forms Webhook (Optional)</label>
-              <input id="editWebhookUrl" type="url" placeholder="https://formspree.io/f/your-id" class="w-full px-3 py-2 rounded-[5px] bg-white border border-hairline text-xs text-ink focus:outline-none focus:border-ink">
-            </div>
-          </div>
-
-          <div class="flex justify-end pt-1">
-            <button type="submit" class="px-4 py-2 rounded-[5px] bg-vermilion hover:bg-vermilionDark text-white text-xs font-semibold transition-colors">
-              Save Brand & Copy
-            </button>
-          </div>
-        </form>
-      </div>
-
-      <!-- TAB 3: PROJECT BRIEFS -->
-      <div id="adminTabBriefs" class="hidden p-6 overflow-y-auto space-y-4 text-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <span class="text-xs font-bold text-ink">Submitted Inquiries</span>
-            <span id="cloudStatusText" class="ml-2 font-mono text-[11px] text-muted">Local Mode</span>
-          </div>
-          <button type="button" id="clearAllBriefsBtn" onclick="handleClearAllBriefs()" class="px-3 py-1.5 rounded-[5px] bg-white border border-hairline hover:border-vermilion text-vermilion text-[11px] font-semibold transition-colors">
-            Clear All
-          </button>
-        </div>
-        <div id="adminBriefsList" class="space-y-3"></div>
-      </div>
-
-      <!-- TAB 4: EXPORT -->
-      <div id="adminTabExport" class="hidden p-6 overflow-y-auto space-y-5 text-sm">
-        <div class="p-5 rounded-[8px] bg-surface border border-hairline space-y-3">
-          <div class="text-xs font-bold uppercase tracking-wider text-ink">Export Production-Ready File</div>
-          <p class="text-xs text-muted leading-relaxed">
-            Click below to download a self-contained <code class="font-mono text-ink font-semibold">index.html</code> with your current Vimeo videos, edited copy, contact email, optional webhook URL, and uploaded portrait photo baked inside.
-          </p>
-          <div class="pt-2">
-            <button type="button" onclick="downloadCleanHtmlFile()" class="px-5 py-2.5 rounded-[6px] bg-ink hover:bg-vermilion text-white text-xs font-semibold inline-flex items-center gap-2 transition-colors">
-              <i class="fa-solid fa-download text-[11px]"></i>
-              <span>Download Ready-to-Host index.html</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div class="px-6 py-3.5 bg-surface border-t border-hairline flex items-center justify-between">
-        <span class="text-[11px] text-muted">Changes apply immediately to the live page.</span>
-        <button type="button" onclick="toggleAdminModal()" class="px-4 py-2 rounded-[5px] bg-white border border-hairline text-muted hover:text-ink text-xs font-medium">Close</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Minimal Toast Notification -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 items-center gap-2.5 px-4 py-2.5 rounded-[6px] bg-ink text-white text-xs font-medium border border-white/10 hidden">
+  <!-- TOAST -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 items-center gap-2 px-4 py-2.5 rounded-[6px] bg-ink text-white text-xs font-medium border border-white/10 hidden">
     <span class="w-1.5 h-1.5 rounded-full bg-vermilion"></span>
-    <span id="toastText">Updated</span>
+    <span id="toastText">Copied email</span>
   </div>
 
-  <!-- ======================================================================== -->
-  <!-- APPLICATION JAVASCRIPT                                                   -->
-  <!-- ======================================================================== -->
-  <script type="module">
-    ///* SITE_CONFIG_START */
-    let SITE_CONFIG = {
-      "heroHeadline": "Retention editing & custom <span class=\"font-serif italic font-normal text-ink\">motion graphics</span> built to hold attention.",
-      "heroSubheadline": "I edit high-retention YouTube videos, SaaS product explainers, and short-form cuts hands-on in Premiere Pro and After Effects—helping founders, creators, and agencies ship sharper videos on a 48-hour turnaround.",
-      "aboutBio1": "I'm a freelance video editor and motion designer with 3+ years of hands-on experience in Adobe Premiere Pro and After Effects. I run Frame House solo—meaning every cut, 3D UI animation, and sound mix is built directly by me without agency middlemen or subcontracting.",
-      "aboutBio2": "Whether you're a SaaS founder launching a new product, a YouTuber tightening retention, or an agency needing a reliable overflow editor who hits 48-hour turnarounds without hand-holding, we work directly 1-on-1 from raw footage to final export.",
-      "contactEmail": "framehouse24@gmail.com",
-      "webhookUrl": ""
-    };
-    ///* SITE_CONFIG_END */
+  <!-- STANDARD SCRIPT (WORKS ON BOTH LOCAL file:/// AND GITHUB PAGES) -->
+  <script>
+    const FALLBACK_VIDEO_THUMB = "data:image/svg+xml;utf8," + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+        <rect width="1280" height="720" fill="#0B0F1A"/>
+        <rect x="48" y="48" width="1184" height="624" fill="none" stroke="#1F2937" stroke-width="2"/>
+        <text x="640" y="370" text-anchor="middle" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="6">FRAME HOUSE</text>
+      </svg>`
+    );
 
-    ///* PROFILE_PHOTO_START */
-    let SAVED_PROFILE_PHOTO = "";
-    ///* PROFILE_PHOTO_END */
-    window.SAVED_PROFILE_PHOTO = SAVED_PROFILE_PHOTO;
-
-    ///* PORTFOLIO_DATA_START */
-    const DEFAULT_VIDEOS = [
+    const VIDEOS = [
       {
-        "id": "fh-rank-1",
-        "title": "ChipaEditor — SaaS Product Launch & UI Explainer",
-        "category": "saas-motion",
-        "tag": "SaaS Motion • 16:9",
-        "aspect": "16:9",
-        "videoUrl": "https://vimeo.com/1254951314",
-        "note": "Custom 3D feature cards, live trading dashboard UI animation, crisp easing, and launch CTA.",
-        "thumbnail": "https://vumbnail.com/1254951314.jpg"
+        id: "fh-1",
+        vimeoId: "1254951314",
+        title: "ChipaEditor — SaaS Product Launch & UI Explainer",
+        category: "saas-motion",
+        tag: "SaaS Motion • 16:9",
+        aspect: "16:9",
+        note: "Custom 3D feature cards, live trading dashboard UI animation, crisp easing, and launch CTA."
       },
       {
-        "id": "fh-rank-2",
-        "title": "From $0 to $13.7M — Talking-Head Motion Edit",
-        "category": "talking-head",
-        "tag": "YouTube Motion • 16:9",
-        "aspect": "16:9",
-        "videoUrl": "https://vimeo.com/1254950326",
-        "note": "3D chess & timeline visuals, animated clock callouts, and high-retention founder pacing.",
-        "thumbnail": "https://vumbnail.com/1254950326.jpg"
+        id: "fh-2",
+        vimeoId: "1254950326",
+        title: "From $0 to $13.7M — Talking-Head Motion Edit",
+        category: "talking-head",
+        tag: "YouTube Motion • 16:9",
+        aspect: "16:9",
+        note: "3D chess & timeline visuals, animated clock callouts, and high-retention founder pacing."
       },
       {
-        "id": "fh-rank-3",
-        "title": "3 Billion Searches — High-Retention YouTube Intro",
-        "category": "talking-head",
-        "tag": "Long-Form • 16:9",
-        "aspect": "16:9",
-        "videoUrl": "https://vimeo.com/1254950864",
-        "note": "Tightened 30-second hook with custom search bar animation, 3D platform visuals, and sound design.",
-        "thumbnail": "https://vumbnail.com/1254950864.jpg"
+        id: "fh-3",
+        vimeoId: "1254950864",
+        title: "3 Billion Searches — High-Retention YouTube Intro",
+        category: "talking-head",
+        tag: "Long-Form • 16:9",
+        aspect: "16:9",
+        note: "Tightened 30-second hook with custom search bar animation, 3D platform visuals, and SFX."
       },
       {
-        "id": "fh-rank-4",
-        "title": "Why Quitting TV Rewires Focus — Documentary Cut",
-        "category": "talking-head",
-        "tag": "Long-Form • 16:9",
-        "aspect": "16:9",
-        "videoUrl": "https://vimeo.com/1254953379",
-        "note": "Stylized 3D visual metaphors, invisible J-cuts, custom icon animations, and balanced vocal leveling.",
-        "thumbnail": "https://vumbnail.com/1254953379.jpg"
+        id: "fh-4",
+        vimeoId: "1254953379",
+        title: "Why Quitting TV Rewires Focus — Documentary Cut",
+        category: "talking-head",
+        tag: "Long-Form • 16:9",
+        aspect: "16:9",
+        note: "Stylized 3D visual metaphors, invisible J-cuts, custom icon animations, and balanced vocal mix."
       },
       {
-        "id": "fh-rank-5",
-        "title": "Tony Robbins Money Lessons — Story-Driven Intro",
-        "category": "talking-head",
-        "tag": "Long-Form • 16:9",
-        "aspect": "16:9",
-        "videoUrl": "https://vimeo.com/1254953664",
-        "note": "Editorial typography, atmospheric B-roll cutaways, and cinematic pacing built to hook viewers.",
-        "thumbnail": "https://vumbnail.com/1254953664.jpg"
+        id: "fh-5",
+        vimeoId: "1254953664",
+        title: "Tony Robbins Money Lessons — Story-Driven Intro",
+        category: "talking-head",
+        tag: "Long-Form • 16:9",
+        aspect: "16:9",
+        note: "Editorial typography, atmospheric B-roll cutaways, and cinematic pacing built to hook viewers."
       },
       {
-        "id": "fh-rank-6",
-        "title": "$70B Revenue Uplift — Kinetic Motion Short",
-        "category": "short-form",
-        "tag": "Short-Form • 9:16",
-        "aspect": "9:16",
-        "videoUrl": "https://vimeo.com/1254949654",
-        "note": "3-second visual hook, custom After Effects data cards, contextual overlays, and synced captions.",
-        "thumbnail": "https://vumbnail.com/1254949654.jpg"
+        id: "fh-6",
+        vimeoId: "1254949654",
+        title: "$70B Revenue Uplift — Kinetic Motion Short",
+        category: "short-form",
+        tag: "Short-Form • 9:16",
+        aspect: "9:16",
+        note: "3-second visual hook, custom After Effects data cards, contextual overlays, and synced captions."
       },
       {
-        "id": "fh-rank-7",
-        "title": "The 9×9 Mandala Method — Educational Breakdown",
-        "category": "saas-motion",
-        "tag": "Educational • 16:9",
-        "aspect": "16:9",
-        "videoUrl": "https://vimeo.com/1254940564",
-        "note": "Animated goal roadmap intro paired with whiteboard callouts, guided zooms, and clean chapter rhythm.",
-        "thumbnail": "https://vumbnail.com/1254940564.jpg"
+        id: "fh-7",
+        vimeoId: "1254940564",
+        title: "The 9×9 Mandala Method — Educational Breakdown",
+        category: "saas-motion",
+        tag: "Educational • 16:9",
+        aspect: "16:9",
+        note: "Animated goal roadmap intro paired with whiteboard callouts, guided zooms, and chapter rhythm."
       },
       {
-        "id": "fh-rank-8",
-        "title": "Fast-Cut Lifestyle & Culinary Montage",
-        "category": "short-form",
-        "tag": "Fast-Cut • 16:9",
-        "aspect": "16:9",
-        "videoUrl": "https://vimeo.com/1254951894",
-        "note": "Beat-synced match cuts, kinetic pacing, and crisp transitions across a 15-second lifestyle sequence.",
-        "thumbnail": "https://vumbnail.com/1254951894.jpg"
+        id: "fh-8",
+        vimeoId: "1254951894",
+        title: "Fast-Cut Lifestyle & Culinary Montage",
+        category: "short-form",
+        tag: "Fast-Cut • 16:9",
+        aspect: "16:9",
+        note: "Beat-synced match cuts, kinetic pacing, and crisp transitions across a 15-second sequence."
       }
     ];
-    ///* PORTFOLIO_DATA_END */
 
-    const LOCAL_KEYS = {
-      videos: "fh_studio_videos_v2",
-      config: "fh_studio_config_v2",
-      briefs: "fh_studio_briefs_v2",
-      portrait: "fh_studio_portrait_v2"
-    };
-
-    let currentVideos = [...DEFAULT_VIDEOS];
-    let currentBriefs = [];
     let activeFilter = "all";
-    let modalHistoryPushed = false;
-    let copyrightClickCount = 0;
-    let copyrightClickTimer = null;
-    let clearAllConfirmArmed = false;
-    let clearAllTimer = null;
-    let userManuallyEditedNotes = false;
-
-    let briefState = {
-      startOption: "Single Paid Test Cut",
-      formatOption: "SaaS & Motion Explainer",
-      addons: [],
-      styleRef: ""
-    };
-
-    function persistLocal() {
-      try {
-        localStorage.setItem(LOCAL_KEYS.videos, JSON.stringify(currentVideos));
-        localStorage.setItem(LOCAL_KEYS.config, JSON.stringify(SITE_CONFIG));
-      } catch (e) {}
-    }
-
-    function saveBriefsLocally() {
-      try {
-        localStorage.setItem(LOCAL_KEYS.briefs, JSON.stringify(currentBriefs));
-      } catch (e) {}
-    }
-
-    function loadLocalState() {
-      try {
-        const storedVideos = localStorage.getItem(LOCAL_KEYS.videos);
-        if (storedVideos) {
-          const parsed = JSON.parse(storedVideos);
-          if (Array.isArray(parsed) && parsed.length > 0) currentVideos = parsed;
-        }
-        const storedConfig = localStorage.getItem(LOCAL_KEYS.config);
-        if (storedConfig) {
-          const parsedCfg = JSON.parse(storedConfig);
-          if (parsedCfg && typeof parsedCfg === "object") {
-            SITE_CONFIG = { ...SITE_CONFIG, ...parsedCfg };
-          }
-        }
-        const storedBriefs = localStorage.getItem(LOCAL_KEYS.briefs);
-        if (storedBriefs) {
-          const parsedBriefs = JSON.parse(storedBriefs);
-          if (Array.isArray(parsedBriefs)) currentBriefs = parsedBriefs;
-        }
-        const storedPortrait = localStorage.getItem(LOCAL_KEYS.portrait);
-        if (storedPortrait && !SAVED_PROFILE_PHOTO) {
-          SAVED_PROFILE_PHOTO = storedPortrait;
-          window.SAVED_PROFILE_PHOTO = storedPortrait;
-        }
-      } catch (e) {}
-    }
+    const thumbCache = {};
 
     function escapeHtml(str) {
       return String(str || "")
@@ -944,111 +308,8 @@
         .replace(/'/g, "'");
     }
 
-    function parseVideoLink(url) {
-      if (!url || !url.trim()) return { type: "unknown", embedUrl: "", originalUrl: "", label: "Video" };
-      const clean = url.trim();
-
-      const vimeoMatch = clean.match(/vimeo\.com\/(?:video\/|reviews\/[^/]+\/videos\/)?(\d+)/);
-      if (vimeoMatch && vimeoMatch[1]) {
-        const vid = vimeoMatch[1];
-        return {
-          type: "vimeo",
-          videoId: vid,
-          label: "Vimeo",
-          embedUrl: `https://player.vimeo.com/video/${vid}?autoplay=1&title=0&byline=0&portrait=0&badge=0&dnt=1`,
-          originalUrl: `https://vimeo.com/${vid}`,
-          thumb: `https://vumbnail.com/${vid}.jpg`,
-          fallbackThumb: window.FALLBACK_VIDEO_THUMB
-        };
-      }
-
-      const ytMatch = clean.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
-      if (ytMatch && ytMatch[1]) {
-        const vid = ytMatch[1];
-        return {
-          type: "youtube",
-          videoId: vid,
-          label: "YouTube",
-          embedUrl: `https://www.youtube.com/embed/${vid}?autoplay=1&rel=0&modestbranding=1`,
-          originalUrl: `https://www.youtube.com/watch?v=${vid}`,
-          thumb: `https://img.youtube.com/vi/${vid}/maxresdefault.jpg`,
-          fallbackThumb: `https://img.youtube.com/vi/${vid}/hqdefault.jpg`
-        };
-      }
-
-      return { type: "direct", label: "Open Link", embedUrl: clean, originalUrl: clean, thumb: "", fallbackThumb: window.FALLBACK_VIDEO_THUMB };
-    }
-
-    // Automatically fetch crisp official Vimeo thumbnails via public oEmbed API
-    async function hydrateVimeoThumbnails() {
-      const vimeoItems = currentVideos.filter((v) => parseVideoLink(v.videoUrl).type === "vimeo");
-      await Promise.all(vimeoItems.map(async (item) => {
-        const parsed = parseVideoLink(item.videoUrl);
-        if (!parsed.videoId) return;
-        try {
-          const res = await fetch(`https://vimeo.com/api/oembed.json?url=${encodeURIComponent(parsed.originalUrl)}&width=1280`);
-          if (!res.ok) return;
-          const data = await res.json();
-          if (data && data.thumbnail_url) {
-            item.thumbnail = data.thumbnail_url;
-            document.querySelectorAll(`[data-thumb-id="${item.id}"]`).forEach((img) => {
-              img.src = data.thumbnail_url;
-            });
-          }
-        } catch (e) {}
-      }));
-    }
-
-    function showToast(msg) {
-      const toast = document.getElementById("toast");
-      document.getElementById("toastText").textContent = msg;
-      toast.classList.remove("hidden");
-      toast.classList.add("flex");
-      setTimeout(() => {
-        toast.classList.add("hidden");
-        toast.classList.remove("flex");
-      }, 3000);
-    }
-
-    window.toggleMobileMenu = function () {
-      document.getElementById("mobileMenu").classList.toggle("hidden");
-    };
-
-    function applySiteConfig() {
-      const h1 = document.querySelector('[data-editable="heroHeadline"]');
-      const sub = document.querySelector('[data-editable="heroSubheadline"]');
-      const bio1 = document.querySelector('[data-editable="aboutBio1"]');
-      const bio2 = document.querySelector('[data-editable="aboutBio2"]');
-
-      if (h1) h1.innerHTML = SITE_CONFIG.heroHeadline;
-      if (sub) sub.textContent = SITE_CONFIG.heroSubheadline;
-      if (bio1) bio1.textContent = SITE_CONFIG.aboutBio1;
-      if (bio2) bio2.textContent = SITE_CONFIG.aboutBio2;
-
-      document.querySelectorAll("[data-contact-email]").forEach((el) => {
-        el.textContent = SITE_CONFIG.contactEmail;
-        el.href = `mailto:${SITE_CONFIG.contactEmail}`;
-      });
-    }
-
-    // -------------------- PORTFOLIO RENDERING (RANKED BEST TO LOW) --------------------
-    function updateCounts() {
-      const counts = {
-        all: currentVideos.length,
-        "saas-motion": currentVideos.filter((v) => v.category === "saas-motion").length,
-        "talking-head": currentVideos.filter((v) => v.category === "talking-head").length,
-        "short-form": currentVideos.filter((v) => v.category === "short-form").length
-      };
-      Object.keys(counts).forEach((k) => {
-        const el = document.getElementById(`count-${k}`);
-        if (el) el.textContent = counts[k];
-      });
-    }
-
     function buildCardHTML(item, rankNum) {
-      const parsed = parseVideoLink(item.videoUrl);
-      const thumb = item.thumbnail || parsed.thumb || window.FALLBACK_VIDEO_THUMB;
-      const fallback = parsed.fallbackThumb || window.FALLBACK_VIDEO_THUMB;
+      const thumb = thumbCache[item.vimeoId] || `https://vumbnail.com/${item.vimeoId}.jpg`;
       const isVertical = item.aspect === "9:16";
       const rankBadge = String(rankNum).padStart(2, "0");
 
@@ -1056,12 +317,12 @@
         <article onclick="openVideoPlayer('${item.id}')" class="work-card group rounded-[8px] border border-hairline bg-white overflow-hidden cursor-pointer flex flex-col justify-between">
           <div class="relative aspect-video w-full bg-[#0B0F1A] overflow-hidden">
             ${isVertical ? `
-              <img data-thumb-id="${item.id}" src="${escapeHtml(thumb)}" alt="" onerror="this.onerror=null; this.src='${escapeHtml(fallback)}';" class="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none" />
+              <img data-vimeo-thumb="${item.vimeoId}" src="${thumb}" alt="" onerror="this.onerror=null; this.src=FALLBACK_VIDEO_THUMB;" class="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none" />
               <div class="relative z-10 w-full h-full flex items-center justify-center py-2">
-                <img data-thumb-id="${item.id}" src="${escapeHtml(thumb)}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src='${escapeHtml(fallback)}';" class="h-full aspect-[9/16] object-cover rounded-[4px] border border-white/15 group-hover:scale-[1.03] transition-transform duration-500" />
+                <img data-vimeo-thumb="${item.vimeoId}" src="${thumb}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src=FALLBACK_VIDEO_THUMB;" class="h-full aspect-[9/16] object-cover rounded-[4px] border border-white/15 group-hover:scale-[1.03] transition-transform duration-500" />
               </div>
             ` : `
-              <img data-thumb-id="${item.id}" src="${escapeHtml(thumb)}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src='${escapeHtml(fallback)}';" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+              <img data-vimeo-thumb="${item.vimeoId}" src="${thumb}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src=FALLBACK_VIDEO_THUMB;" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
             `}
 
             <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none z-10"></div>
@@ -1080,42 +341,30 @@
             </div>
           </div>
 
-          <div class="p-5 flex-1 flex flex-col justify-between">
-            <div>
-              <div class="font-mono text-[11px] text-muted mb-1.5">${escapeHtml(item.tag)}</div>
-              <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">
-                ${escapeHtml(item.title)}
-              </h3>
-              <p class="mt-2 text-xs text-muted leading-relaxed">
-                ${escapeHtml(item.note)}
-              </p>
-            </div>
-
-            <div class="mt-4 pt-3 border-t border-hairline">
-              <button type="button" onclick="requestSimilarStyle(event, '${item.category}', '${item.title.replace(/'/g, "\\'")}')" class="text-xs font-semibold text-muted hover:text-vermilion transition-colors">
-                Request this style →
-              </button>
-            </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="font-mono text-[11px] text-muted mb-1.5">${escapeHtml(item.tag)}</div>
+            <h3 class="text-[15px] font-bold text-ink leading-snug group-hover:text-vermilion transition-colors">
+              ${escapeHtml(item.title)}
+            </h3>
+            <p class="mt-2 text-xs text-muted leading-relaxed">
+              ${escapeHtml(item.note)}
+            </p>
           </div>
         </article>
       `;
     }
 
     function renderPortfolio() {
-      updateCounts();
-      const container = document.getElementById("portfolioGrid");
       const items = activeFilter === "all"
-        ? currentVideos
-        : currentVideos.filter((v) => v.category === activeFilter);
+        ? VIDEOS
+        : VIDEOS.filter((v) => v.category === activeFilter);
 
-      container.innerHTML = `
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          ${items.map((item, idx) => buildCardHTML(item, idx + 1)).join("")}
-        </div>
-      `;
+      document.getElementById("portfolioGrid").innerHTML = items
+        .map((item, idx) => buildCardHTML(item, idx + 1))
+        .join("");
     }
 
-    window.filterPortfolio = function (cat) {
+    function filterPortfolio(cat) {
       activeFilter = cat;
       document.querySelectorAll(".filter-tab").forEach((btn) => {
         btn.className = btn.getAttribute("data-filter") === cat
@@ -1123,11 +372,10 @@
           : "filter-tab px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors";
       });
       renderPortfolio();
-    };
+    }
 
-    // -------------------- VIDEO MODAL PLAYER --------------------
-    window.openVideoPlayer = function (id) {
-      const item = currentVideos.find((v) => v.id === id);
+    function openVideoPlayer(id) {
+      const item = VIDEOS.find((v) => v.id === id);
       if (!item) return;
 
       const modal = document.getElementById("videoModal");
@@ -1136,22 +384,9 @@
 
       document.getElementById("modalVideoTitle").textContent = item.title;
       document.getElementById("modalVideoSpecs").textContent = item.tag;
+      document.getElementById("modalExternalLink").href = `https://vimeo.com/${item.vimeoId}`;
 
-      const parsed = parseVideoLink(item.videoUrl);
-      const extLink = document.getElementById("modalExternalLink");
-      const extLabel = document.getElementById("modalExternalLabel");
-      if (parsed.originalUrl) {
-        extLink.href = parsed.originalUrl;
-        extLabel.textContent = parsed.label || "Watch";
-        extLink.classList.remove("hidden");
-        extLink.classList.add("sm:inline-flex");
-      } else {
-        extLink.classList.add("hidden");
-        extLink.classList.remove("sm:inline-flex");
-      }
-
-      const isVertical = item.aspect === "9:16";
-      if (isVertical) {
+      if (item.aspect === "9:16") {
         card.className = "relative z-10 w-[84vw] max-w-[360px] overflow-hidden flex flex-col items-center my-auto cursor-default rounded-[8px] border border-white/15 bg-ink";
         mount.className = "w-full aspect-[9/16] max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden mx-auto";
       } else {
@@ -1159,529 +394,70 @@
         mount.className = "w-full aspect-video max-h-[75dvh] bg-black relative flex items-center justify-center overflow-hidden";
       }
 
-      mount.innerHTML = `<iframe src="${escapeHtml(parsed.embedUrl)}" class="w-full h-full border-0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" allowfullscreen></iframe>`;
+      const embedUrl = `https://player.vimeo.com/video/${item.vimeoId}?autoplay=1&title=0&byline=0&portrait=0&badge=0&dnt=1`;
+      mount.innerHTML = `<iframe src="${embedUrl}" class="w-full h-full border-0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" allowfullscreen></iframe>`;
 
       modal.classList.remove("hidden");
       modal.classList.add("flex");
+    }
 
-      try {
-        window.history.pushState({ modalOpen: true }, "", "#watch");
-        modalHistoryPushed = true;
-      } catch (e) {}
-    };
-
-    window.closeVideoModal = function (fromPopState) {
+    function closeVideoModal() {
       const modal = document.getElementById("videoModal");
-      if (!modal || modal.classList.contains("hidden")) return;
-
       document.getElementById("modalPlayerMount").innerHTML = "";
       modal.classList.add("hidden");
       modal.classList.remove("flex");
+    }
 
-      if (modalHistoryPushed && !fromPopState) {
-        modalHistoryPushed = false;
-        try {
-          if (window.location.hash === "#watch") window.history.back();
-        } catch (e) {}
+    function copyEmail() {
+      const email = "framehouse24@gmail.com";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => showToast("Copied framehouse24@gmail.com"));
       } else {
-        modalHistoryPushed = false;
+        const tmp = document.createElement("textarea");
+        tmp.value = email;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        document.body.removeChild(tmp);
+        showToast("Copied framehouse24@gmail.com");
       }
-    };
-
-    window.addEventListener("popstate", () => {
-      const modal = document.getElementById("videoModal");
-      if (modal && !modal.classList.contains("hidden")) window.closeVideoModal(true);
-    });
-
-    // -------------------- PROJECT BRIEF FORM --------------------
-    window.markNotesEdited = function () {
-      userManuallyEditedNotes = true;
-    };
-
-    function syncBriefNotes(forceUpdate) {
-      if (userManuallyEditedNotes && !forceUpdate) return;
-      const notesEl = document.getElementById("briefNotes");
-      if (!notesEl) return;
-
-      const styleSentence = briefState.styleRef
-        ? ` Reference style: "${briefState.styleRef}".`
-        : "";
-      const addonSentence = briefState.addons.length > 0
-        ? ` Add-ons: ${briefState.addons.join(", ")}.`
-        : "";
-
-      notesEl.value = `Looking for: ${briefState.startOption} (${briefState.formatOption}).${styleSentence}${addonSentence}\n\nLink & project details: `;
     }
 
-    window.selectStartOption = function (opt) {
-      briefState.startOption = opt;
-      document.querySelectorAll(".start-opt-btn").forEach((btn) => {
-        btn.className = btn.textContent.trim() === opt
-          ? "start-opt-btn px-3.5 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors"
-          : "start-opt-btn px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors";
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toastText").textContent = msg;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 2500);
+    }
+
+    // Upgrade thumbnails via Vimeo's official oEmbed API when online
+    function hydrateVimeoThumbnails() {
+      VIDEOS.forEach((item) => {
+        fetch(`https://vimeo.com/api/oembed.json?url=${encodeURIComponent("https://vimeo.com/" + item.vimeoId)}&width=1280`)
+          .then((res) => (res.ok ? res.json() : null))
+          .then((data) => {
+            if (data && data.thumbnail_url) {
+              thumbCache[item.vimeoId] = data.thumbnail_url;
+              document.querySelectorAll(`[data-vimeo-thumb="${item.vimeoId}"]`).forEach((img) => {
+                img.src = data.thumbnail_url;
+              });
+            }
+          })
+          .catch(() => {});
       });
-      syncBriefNotes(false);
-    };
-
-    window.selectEngagementAndScroll = function (e, opt) {
-      e.preventDefault();
-      window.selectStartOption(opt);
-      document.getElementById("brief").scrollIntoView({ behavior: "smooth" });
-      setTimeout(() => document.getElementById("briefName").focus(), 400);
-    };
-
-    window.selectFormatOption = function (opt) {
-      briefState.formatOption = opt;
-      document.querySelectorAll(".format-opt-btn").forEach((btn) => {
-        btn.className = btn.textContent.trim() === opt
-          ? "format-opt-btn px-3 py-2 rounded-[6px] text-xs font-semibold bg-ink text-white transition-colors"
-          : "format-opt-btn px-3 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink transition-colors";
-      });
-      syncBriefNotes(false);
-    };
-
-    window.toggleAddon = function (addon) {
-      const idx = briefState.addons.indexOf(addon);
-      if (idx > -1) briefState.addons.splice(idx, 1);
-      else briefState.addons.push(addon);
-
-      document.querySelectorAll(".addon-btn").forEach((btn) => {
-        const name = btn.getAttribute("data-addon");
-        const active = briefState.addons.includes(name);
-        if (active) {
-          btn.className = "addon-btn px-3.5 py-2 rounded-[6px] text-xs font-semibold bg-surface border border-ink text-ink inline-flex items-center gap-1.5 transition-colors";
-          btn.innerHTML = `<i class="fa-solid fa-check text-[10px] text-vermilion"></i><span>${name}</span>`;
-        } else {
-          btn.className = "addon-btn px-3.5 py-2 rounded-[6px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink inline-flex items-center gap-1.5 transition-colors";
-          btn.innerHTML = `<i class="fa-solid fa-plus text-[10px]"></i><span>${name}</span>`;
-        }
-      });
-      syncBriefNotes(false);
-    };
-
-    window.requestSimilarStyle = function (e, category, title) {
-      e.stopPropagation();
-      briefState.styleRef = title;
-      const map = {
-        "saas-motion": "SaaS & Motion Explainer",
-        "talking-head": "YouTube Long-Form",
-        "short-form": "Short-Form & Reels"
-      };
-      if (map[category]) window.selectFormatOption(map[category]);
-      userManuallyEditedNotes = false;
-      syncBriefNotes(true);
-      document.getElementById("brief").scrollIntoView({ behavior: "smooth" });
-      setTimeout(() => document.getElementById("briefNotes").focus(), 400);
-    };
-
-    window.handleBriefSubmit = async function (e) {
-      e.preventDefault();
-      const btn = document.getElementById("submitBriefBtn");
-      btn.disabled = true;
-      btn.innerHTML = `<span>Sending...</span>`;
-
-      const payload = {
-        name: document.getElementById("briefName").value.trim(),
-        email: document.getElementById("briefEmail").value.trim(),
-        notes: document.getElementById("briefNotes").value.trim(),
-        startOption: briefState.startOption,
-        formatOption: briefState.formatOption,
-        addons: [...briefState.addons],
-        createdAt: Date.now()
-      };
-
-      currentBriefs.unshift({ id: "local-" + Date.now(), ...payload });
-      saveBriefsLocally();
-      renderAdminBriefs();
-
-      if (SITE_CONFIG.webhookUrl) {
-        try {
-          await fetch(SITE_CONFIG.webhookUrl, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify(payload)
-          });
-        } catch (err) {
-          console.error("Webhook delivery error:", err);
-        }
-      }
-
-      const subject = `Frame House Brief: ${payload.startOption} (${payload.formatOption}) — ${payload.name}`;
-      const mailBody = `${payload.notes}\n\n---\nFrom: ${payload.name} (${payload.email})\nScope: ${payload.startOption} | Format: ${payload.formatOption}${payload.addons.length ? `\nAdd-Ons: ${payload.addons.join(", ")}` : ""}`;
-      document.getElementById("fallbackMailtoBtn").href =
-        `mailto:${SITE_CONFIG.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailBody)}`;
-
-      document.getElementById("confirmationSummary").innerHTML = `
-        <div><strong class="text-ink">From:</strong> ${escapeHtml(payload.name)} (${escapeHtml(payload.email)})</div>
-        <div><strong class="text-ink">Scope:</strong> ${escapeHtml(payload.startOption)} • ${escapeHtml(payload.formatOption)}</div>
-        ${payload.addons.length ? `<div><strong class="text-ink">Add-Ons:</strong> ${escapeHtml(payload.addons.join(", "))}</div>` : ""}
-        <div><strong class="text-ink">Notes:</strong> ${escapeHtml(payload.notes)}</div>
-      `;
-
-      document.getElementById("inquiryFormWrap").classList.add("hidden");
-      document.getElementById("inquiryConfirmation").classList.remove("hidden");
-
-      btn.disabled = false;
-      btn.innerHTML = `<span>Send Project Brief</span><span>→</span>`;
-      showToast("Project brief ready");
-    };
-
-    window.resetInquiryForm = function () {
-      document.getElementById("projectBriefForm").reset();
-      briefState.styleRef = "";
-      userManuallyEditedNotes = false;
-      syncBriefNotes(true);
-      document.getElementById("inquiryConfirmation").classList.add("hidden");
-      document.getElementById("inquiryFormWrap").classList.remove("hidden");
-    };
-
-    // -------------------- HIDDEN SITE MANAGER --------------------
-    window.toggleAdminModal = function () {
-      const modal = document.getElementById("adminModal");
-      if (modal.classList.contains("hidden")) {
-        renderAdminVideoList();
-        populateBrandForm();
-        renderAdminBriefs();
-        modal.classList.remove("hidden");
-        modal.classList.add("flex");
-      } else {
-        modal.classList.add("hidden");
-        modal.classList.remove("flex");
-      }
-    };
-
-    window.switchAdminTab = function (tab) {
-      ["videos", "brand", "briefs", "export"].forEach((t) => {
-        const cap = t.charAt(0).toUpperCase() + t.slice(1);
-        document.getElementById(`adminTab${cap}`).classList.toggle("hidden", t !== tab);
-        document.getElementById(`adminTabBtn${cap}`).className = t === tab
-          ? "px-3 py-1.5 rounded-[5px] text-xs font-semibold bg-ink text-white"
-          : "px-3 py-1.5 rounded-[5px] text-xs font-medium bg-white border border-hairline text-muted hover:text-ink";
-      });
-    };
-
-    function renderAdminVideoList() {
-      document.getElementById("adminVideoCount").textContent = currentVideos.length;
-      const list = document.getElementById("adminVideoList");
-      list.innerHTML = currentVideos.map((v, idx) => `
-        <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 p-2.5 rounded-[6px] bg-surface border border-hairline text-xs">
-          <div class="min-w-0 flex-1">
-            <div class="font-semibold text-ink truncate">${idx + 1}. ${escapeHtml(v.title)}</div>
-            <div class="font-mono text-[11px] text-muted truncate">${escapeHtml(v.tag)} • ${escapeHtml(v.videoUrl)}</div>
-          </div>
-          <div class="flex items-center gap-1 shrink-0">
-            <select onchange="changeVideoCategory('${v.id}', this.value)" class="px-2 py-1 rounded-[4px] bg-white border border-hairline text-[11px] text-ink">
-              <option value="saas-motion" ${v.category === "saas-motion" ? "selected" : ""}>SaaS & Motion</option>
-              <option value="talking-head" ${v.category === "talking-head" ? "selected" : ""}>Long-Form</option>
-              <option value="short-form" ${v.category === "short-form" ? "selected" : ""}>Short-Form</option>
-            </select>
-            <button type="button" onclick="moveVideo('${v.id}', -1)" class="px-2 py-1 rounded-[4px] bg-white border border-hairline hover:border-ink text-ink" title="Move Up">↑</button>
-            <button type="button" onclick="moveVideo('${v.id}', 1)" class="px-2 py-1 rounded-[4px] bg-white border border-hairline hover:border-ink text-ink" title="Move Down">↓</button>
-            <button type="button" onclick="startEditVideo('${v.id}')" class="px-2 py-1 rounded-[4px] bg-white border border-hairline hover:border-ink text-ink">Edit</button>
-            <button type="button" onclick="deleteVideo('${v.id}')" class="px-2 py-1 rounded-[4px] bg-white border border-hairline hover:border-vermilion text-vermilion">Del</button>
-          </div>
-        </div>
-      `).join("");
     }
-
-    window.changeVideoCategory = function (id, newCat) {
-      const item = currentVideos.find((v) => v.id === id);
-      if (!item) return;
-      item.category = newCat;
-      const defaults = {
-        "saas-motion": "SaaS Motion • 16:9",
-        "talking-head": "Long-Form • 16:9",
-        "short-form": "Short-Form • 9:16"
-      };
-      item.tag = defaults[newCat] || item.tag;
-      renderPortfolio();
-      renderAdminVideoList();
-      persistLocal();
-      showToast("Category updated");
-    };
-
-    window.handleSaveVideo = function (e) {
-      e.preventDefault();
-      const editId = document.getElementById("editVideoId").value;
-      const title = document.getElementById("inputVideoTitle").value.trim();
-      const videoUrl = document.getElementById("inputVideoUrl").value.trim();
-      const category = document.getElementById("inputVideoCategory").value;
-      const customTag = document.getElementById("inputVideoTag").value.trim();
-      const customThumb = document.getElementById("inputVideoThumb").value.trim();
-      const note = document.getElementById("inputVideoNote").value.trim();
-
-      const tagDefaults = {
-        "saas-motion": "SaaS Motion • 16:9",
-        "talking-head": "Long-Form • 16:9",
-        "short-form": "Short-Form • 9:16"
-      };
-      const parsed = parseVideoLink(videoUrl);
-      const tag = customTag || tagDefaults[category];
-      const aspect = tag.includes("9:16") ? "9:16" : "16:9";
-
-      if (editId) {
-        const item = currentVideos.find((v) => v.id === editId);
-        if (item) {
-          Object.assign(item, {
-            title,
-            videoUrl,
-            category,
-            aspect,
-            tag,
-            note,
-            thumbnail: customThumb || parsed.thumb || item.thumbnail
-          });
-        }
-      } else {
-        currentVideos.unshift({
-          id: "fh-" + Date.now(),
-          title,
-          videoUrl,
-          category,
-          aspect,
-          tag,
-          note,
-          thumbnail: customThumb || parsed.thumb || ""
-        });
-      }
-
-      renderPortfolio();
-      renderAdminVideoList();
-      hydrateVimeoThumbnails();
-      window.resetVideoForm();
-      persistLocal();
-      showToast("Video saved");
-    };
-
-    window.startEditVideo = function (id) {
-      const item = currentVideos.find((v) => v.id === id);
-      if (!item) return;
-      document.getElementById("editVideoId").value = item.id;
-      document.getElementById("inputVideoTitle").value = item.title;
-      document.getElementById("inputVideoUrl").value = item.videoUrl;
-      document.getElementById("inputVideoCategory").value = item.category;
-      document.getElementById("inputVideoTag").value = item.tag;
-      document.getElementById("inputVideoThumb").value = item.thumbnail || "";
-      document.getElementById("inputVideoNote").value = item.note;
-      document.getElementById("videoFormHeading").textContent = "Editing Video";
-      document.getElementById("cancelVideoEditBtn").classList.remove("hidden");
-    };
-
-    window.resetVideoForm = function () {
-      document.getElementById("videoForm").reset();
-      document.getElementById("editVideoId").value = "";
-      document.getElementById("videoFormHeading").textContent = "+ Add Video";
-      document.getElementById("cancelVideoEditBtn").classList.add("hidden");
-    };
-
-    window.moveVideo = function (id, dir) {
-      const idx = currentVideos.findIndex((v) => v.id === id);
-      const target = idx + dir;
-      if (idx === -1 || target < 0 || target >= currentVideos.length) return;
-      [currentVideos[idx], currentVideos[target]] = [currentVideos[target], currentVideos[idx]];
-      renderPortfolio();
-      renderAdminVideoList();
-      persistLocal();
-    };
-
-    window.deleteVideo = function (id) {
-      currentVideos = currentVideos.filter((v) => v.id !== id);
-      renderPortfolio();
-      renderAdminVideoList();
-      persistLocal();
-      showToast("Video deleted");
-    };
-
-    window.restoreDefaultVideos = function () {
-      currentVideos = [...DEFAULT_VIDEOS];
-      renderPortfolio();
-      renderAdminVideoList();
-      hydrateVimeoThumbnails();
-      persistLocal();
-      showToast("Restored 8 ranked Vimeo videos");
-    };
-
-    function populateBrandForm() {
-      document.getElementById("editHeroHeadline").value = SITE_CONFIG.heroHeadline;
-      document.getElementById("editHeroSubheadline").value = SITE_CONFIG.heroSubheadline;
-      document.getElementById("editAboutBio1").value = SITE_CONFIG.aboutBio1;
-      document.getElementById("editAboutBio2").value = SITE_CONFIG.aboutBio2;
-      document.getElementById("editContactEmail").value = SITE_CONFIG.contactEmail;
-      document.getElementById("editWebhookUrl").value = SITE_CONFIG.webhookUrl || "";
-    }
-
-    window.handleSaveBrandSettings = function (e) {
-      e.preventDefault();
-      SITE_CONFIG.heroHeadline = document.getElementById("editHeroHeadline").value.trim() || SITE_CONFIG.heroHeadline;
-      SITE_CONFIG.heroSubheadline = document.getElementById("editHeroSubheadline").value.trim() || SITE_CONFIG.heroSubheadline;
-      SITE_CONFIG.aboutBio1 = document.getElementById("editAboutBio1").value.trim() || SITE_CONFIG.aboutBio1;
-      SITE_CONFIG.aboutBio2 = document.getElementById("editAboutBio2").value.trim() || SITE_CONFIG.aboutBio2;
-      SITE_CONFIG.contactEmail = document.getElementById("editContactEmail").value.trim() || "framehouse24@gmail.com";
-      SITE_CONFIG.webhookUrl = document.getElementById("editWebhookUrl").value.trim();
-
-      applySiteConfig();
-      persistLocal();
-      showToast("Brand & copy updated");
-    };
-
-    window.handlePortraitUpload = function (event) {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function (e) {
-        const img = new Image();
-        img.onload = function () {
-          const maxW = 540;
-          const scale = Math.min(1, maxW / img.width);
-          const canvas = document.createElement("canvas");
-          canvas.width = Math.round(img.width * scale);
-          canvas.height = Math.round(img.height * scale);
-          const ctx = canvas.getContext("2d");
-          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-
-          const dataUrl = canvas.toDataURL("image/jpeg", 0.88);
-          SAVED_PROFILE_PHOTO = dataUrl;
-          window.SAVED_PROFILE_PHOTO = dataUrl;
-          try {
-            localStorage.setItem(LOCAL_KEYS.portrait, dataUrl);
-          } catch (err) {}
-          document.querySelectorAll("[data-profile-img]").forEach((el) => (el.src = dataUrl));
-          showToast("Portrait saved — export index.html in Export tab");
-        };
-        img.src = e.target.result;
-      };
-      reader.readAsDataURL(file);
-    };
-
-    function renderAdminBriefs() {
-      document.getElementById("briefsCountBadge").textContent = currentBriefs.length;
-      const list = document.getElementById("adminBriefsList");
-      if (currentBriefs.length === 0) {
-        list.innerHTML = `<div class="p-6 text-center text-xs text-muted border border-dashed border-hairline rounded-[6px]">No project briefs submitted yet.</div>`;
-        return;
-      }
-
-      list.innerHTML = currentBriefs.map((b) => `
-        <div class="p-4 rounded-[6px] bg-surface border border-hairline text-xs space-y-1.5">
-          <div class="flex items-start justify-between gap-2">
-            <div>
-              <span class="font-bold text-ink">${escapeHtml(b.name)}</span>
-              <span class="block font-mono text-vermilion">${escapeHtml(b.email)}</span>
-            </div>
-            <div class="flex items-center gap-2 shrink-0">
-              <span class="font-mono text-[11px] text-muted">${b.createdAt ? new Date(b.createdAt).toLocaleString() : ""}</span>
-              <button type="button" onclick="deleteBrief('${b.id}')" class="px-2 py-1 rounded-[4px] bg-white border border-hairline hover:border-vermilion text-vermilion text-[11px]">Delete</button>
-            </div>
-          </div>
-          <div class="font-mono text-[11px] text-muted">
-            ${escapeHtml(b.startOption)} • ${escapeHtml(b.formatOption)}${b.addons && b.addons.length ? " • " + escapeHtml(b.addons.join(", ")) : ""}
-          </div>
-          <p class="text-ink pt-1 leading-relaxed whitespace-pre-wrap">${escapeHtml(b.notes)}</p>
-        </div>
-      `).join("");
-    }
-
-    window.deleteBrief = function (id) {
-      currentBriefs = currentBriefs.filter((b) => b.id !== id);
-      saveBriefsLocally();
-      renderAdminBriefs();
-      showToast("Brief deleted");
-    };
-
-    window.handleClearAllBriefs = function () {
-      const btn = document.getElementById("clearAllBriefsBtn");
-      if (!clearAllConfirmArmed) {
-        clearAllConfirmArmed = true;
-        btn.textContent = "Click again to confirm";
-        clearAllTimer = setTimeout(() => {
-          clearAllConfirmArmed = false;
-          btn.textContent = "Clear All";
-        }, 3500);
-        return;
-      }
-      clearAllConfirmArmed = false;
-      if (clearAllTimer) clearTimeout(clearAllTimer);
-      btn.textContent = "Clear All";
-      currentBriefs = [];
-      saveBriefsLocally();
-      renderAdminBriefs();
-      showToast("All briefs cleared");
-    };
-
-    window.downloadCleanHtmlFile = function () {
-      document.getElementById("adminModal").classList.add("hidden");
-      document.getElementById("adminModal").classList.remove("flex");
-      window.closeVideoModal();
-
-      let src = document.documentElement.outerHTML;
-      src = src.replace(
-        /\/\/\/\* SITE_CONFIG_START \*\/[\s\S]*?\/\/\/\* SITE_CONFIG_END \*\//,
-        `///* SITE_CONFIG_START */\n    let SITE_CONFIG = ${JSON.stringify(SITE_CONFIG, null, 2)};\n    ///* SITE_CONFIG_END */`
-      );
-      src = src.replace(
-        /\/\/\/\* PORTFOLIO_DATA_START \*\/[\s\S]*?\/\/\/\* PORTFOLIO_DATA_END \*\//,
-        `///* PORTFOLIO_DATA_START */\n    const DEFAULT_VIDEOS = ${JSON.stringify(currentVideos, null, 2)};\n    ///* PORTFOLIO_DATA_END */`
-      );
-      src = src.replace(
-        /\/\/\/\* PROFILE_PHOTO_START \*\/[\s\S]*?\/\/\/\* PROFILE_PHOTO_END \*\//,
-        `///* PROFILE_PHOTO_START */\n    let SAVED_PROFILE_PHOTO = ${JSON.stringify(SAVED_PROFILE_PHOTO || "")};\n    ///* PROFILE_PHOTO_END */`
-      );
-
-      const blob = new Blob(["<!DOCTYPE html>\n" + src], { type: "text/html" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "index.html";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      showToast("Downloaded ready-to-host index.html");
-    };
-
-    window.handleSecretCopyrightClick = function () {
-      copyrightClickCount++;
-      if (copyrightClickTimer) clearTimeout(copyrightClickTimer);
-      if (copyrightClickCount >= 3) {
-        copyrightClickCount = 0;
-        window.toggleAdminModal();
-        return;
-      }
-      copyrightClickTimer = setTimeout(() => {
-        copyrightClickCount = 0;
-      }, 900);
-    };
-
-    function checkAdminHash() {
-      const h = (window.location.hash || "").toLowerCase();
-      if (h === "#admin" || h === "#manage") window.toggleAdminModal();
-    }
-
-    window.addEventListener("hashchange", checkAdminHash);
 
     window.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") {
-        window.closeVideoModal();
-        return;
-      }
-      const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
-      if (tag === "input" || tag === "textarea" || tag === "select") return;
-      if (e.shiftKey && (e.key === "M" || e.key === "m")) {
-        e.preventDefault();
-        window.toggleAdminModal();
-      }
+      if (e.key === "Escape") closeVideoModal();
     });
 
-    window.onload = function () {
-      loadLocalState();
-      if (SAVED_PROFILE_PHOTO) {
-        document.querySelectorAll("[data-profile-img]").forEach((el) => (el.src = SAVED_PROFILE_PHOTO));
-      }
-      applySiteConfig();
-      renderPortfolio();
-      hydrateVimeoThumbnails();
-      renderAdminBriefs();
-      syncBriefNotes(true);
-      checkAdminHash();
-    };
+    // Run immediately on load
+    renderPortfolio();
+    hydrateVimeoThumbnails();
   </script>
 
 </body>
